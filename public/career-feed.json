@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T08:02:04.151Z",
+  "generatedAt": "2026-11-29T07:40:59.070Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -4820,17 +4820,17 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2026-11-28T08:02:04.151Z",
-      "lastSuccessAt": "2026-11-28T08:02:04.151Z",
-      "count": 1,
-      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-11-29T07:40:59.070Z",
+      "lastSuccessAt": "2026-11-29T07:40:59.070Z",
+      "count": 3,
+      "message": "本轮读取 3 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2026-11-28T08:02:04.151Z",
-      "lastSuccessAt": "2026-11-28T08:02:04.151Z",
+      "lastAttemptAt": "2026-11-29T07:40:59.070Z",
+      "lastSuccessAt": "2026-11-29T07:40:59.070Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -4838,8 +4838,8 @@
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2026-11-28T08:02:04.151Z",
-      "lastSuccessAt": "2026-11-28T08:02:04.151Z",
+      "lastAttemptAt": "2026-11-29T07:40:59.070Z",
+      "lastSuccessAt": "2026-11-29T07:40:59.070Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -4847,8 +4847,8 @@
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2026-11-28T08:02:04.151Z",
-      "lastSuccessAt": "2026-11-28T08:02:04.151Z",
+      "lastAttemptAt": "2026-11-29T07:40:59.070Z",
+      "lastSuccessAt": "2026-11-29T07:40:59.070Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -4856,8 +4856,8 @@
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2026-11-28T08:02:04.151Z",
-      "lastSuccessAt": "2026-11-28T08:02:04.151Z",
+      "lastAttemptAt": "2026-11-29T07:40:59.070Z",
+      "lastSuccessAt": "2026-11-29T07:40:59.070Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -4865,17 +4865,17 @@
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2026-11-28T08:02:04.151Z",
-      "lastSuccessAt": "2026-11-28T08:02:04.151Z",
-      "count": 1,
-      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-11-29T07:40:59.070Z",
+      "lastSuccessAt": "2026-11-29T07:40:59.070Z",
+      "count": 0,
+      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "arxiv",
       "name": "arXiv 论文",
       "state": "ok",
-      "lastAttemptAt": "2026-11-28T08:02:04.151Z",
-      "lastSuccessAt": "2026-11-28T08:02:04.151Z",
+      "lastAttemptAt": "2026-11-29T07:40:59.070Z",
+      "lastSuccessAt": "2026-11-29T07:40:59.070Z",
       "count": 38,
       "message": "本轮读取 38 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -4883,8 +4883,8 @@
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2026-11-28T08:02:04.151Z",
-      "lastSuccessAt": "2026-11-28T08:02:04.151Z",
+      "lastAttemptAt": "2026-11-29T07:40:59.070Z",
+      "lastSuccessAt": "2026-11-29T07:40:59.070Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     }
@@ -4909,7 +4909,32 @@
         "比上市节奏更分化的是商业化路径。离开展会和表演舞台后,这批机器人开始分头找活干——进车厂搬轴承、进药房值夜班、进快递站分包裹、进医院做保洁,甚至标价9998元卖给普通消费者。谁已经靠卖货回血,谁还停留在试点和交付爬坡,差距正在拉大。",
         "截至2026年11月27日,这批头部公司走到哪一步了?《芯智能头条》逐一盘点了13家人形机器人及具身智能企业的产品、生意与IPO最新进展。"
       ],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
+      "id": "article-efca00c6099119b08e428e88",
+      "title": "大模型无法击穿的,才是具身智能真正壁垒-36氪",
+      "date": "2026-11-27T04:00:00.000Z",
+      "category": "行业动态",
+      "summary": "隐隐地,行业愈发回归一个共识:谁能更早地进入场景创造价值,谁才能走向通用未来。\n## 逆势融资背后,全国首个具身前置仓来了\n正如创投圈的普遍体感:从下半年开始,投资人出手的具身案例明显变少。\n毕竟,担忧摆在眼前:底层技术尚未收敛,产品等待量产交付,寻找真实造血场景的迫切性也愈发强烈。创业公司眼下的竞争不是融钱,而是能否把钱变成可落地、能干活的产品。\nIDC一份报告指出,机器人正在从“能走能跳”的技术展示阶段进入“能干活、能赚钱”的商业验证阶段。在这一转向中,谁能率先在真实场景中建立可复用的作业能力,谁就能占据先机。\n这正是零次方机器人的优势。\n工信部办公厅和国务院国资委办公厅联合印发《2026年度人形机器人与具身智能实景实训专项行动》,明确提出了“实景实训—数据沉淀—产品迭代—规模部署”的闭环路径,以及到2026年底形成万台级落地能力的目标。9大重点实训场景中,表演、展示不在其列,全为荷枪实弹的实际产线,当中就包括仓储物流、配送零售。 [...] 直播 \n 视频 \n 专题 \n 活动 \n 广东\n 浙江\n 四川\n 安徽\n 江苏\n搜索\n项目推荐\n我要入驻\n城市合作\n# 大模型无法击穿的,才是具身智能真正壁垒\n投资界_·_ 2026年11月27日 03:56\n产业信号。\n具身智能洗牌之下,投资人继续用脚投票。\n投资界获悉,零次方机器人完成数亿元新一轮融资。本轮投资方包括清科产投、锡洲国际、卓源亚洲、粤民溯锋、无锡滨湖、合肥建投、合肥产投国正、杰克集团以及多家产业战略投资方。老股东同创伟业、力合基金、接力天使继续超额加注。\n零次方团队以Picking为切入点,持续提升抓取技能的泛化能力,旗下机器人陆续走进便利店、仓库。\n走进具身竞赛下半场,真实场景履约始终是具身智能的核心考验。正如零次方最新发布并开源的新一代具身模型Zerith-V2.5与具身自进化框架ESI、约1000小时真实机器人交互数据集,在零售、仓储等真实场景的履约中,打通了模型能力向物理执行转化的链路,将全国首个具身前置仓落地在合肥。 [...] Image 5\n此外,团队开源约1000小时真实机器人交互数据集,涵盖双",
+      "relevance": "",
+      "url": "https://m.36kr.com/p/4087456845970050",
+      "sourceName": "m.36kr.com",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手",
+        "仿真与迁移",
+        "数据与评测"
+      ],
+      "highlights": [
+        "## 逆势融资背后,全国首个具身前置仓来了\n正如创投圈的普遍体感:从下半年开始,投资人出手的具身案例明显变少。",
+        "IDC一份报告指出,机器人正在从“能走能跳”的技术展示阶段进入“能干活、能赚钱”的商业验证阶段。在这一转向中,谁能率先在真实场景中建立可复用的作业能力,谁就能占据先机。",
+        "这正是零次方机器人的优势。"
+      ],
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -4936,7 +4961,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T18:59:36.000Z",
       "kind": "paper"
@@ -4965,7 +4990,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T18:40:47.000Z",
       "kind": "paper"
@@ -5000,7 +5025,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T17:39:10.000Z",
       "kind": "paper"
@@ -5028,7 +5053,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T17:25:17.000Z",
       "kind": "paper"
@@ -5051,7 +5076,7 @@
       ],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T17:23:01.000Z",
       "kind": "paper"
@@ -5079,7 +5104,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T17:19:06.000Z",
       "kind": "paper"
@@ -5111,7 +5136,7 @@
         "VLA 与动作模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T16:39:10.000Z",
       "kind": "paper"
@@ -5140,7 +5165,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T16:30:15.000Z",
       "kind": "paper"
@@ -5174,7 +5199,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T16:29:17.000Z",
       "kind": "paper"
@@ -5206,7 +5231,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T16:24:11.000Z",
       "kind": "paper"
@@ -5239,7 +5264,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T15:36:13.000Z",
       "kind": "paper"
@@ -5263,7 +5288,7 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T15:32:39.000Z",
       "kind": "paper"
@@ -5293,7 +5318,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T15:32:21.000Z",
       "kind": "paper"
@@ -5320,7 +5345,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T15:20:36.000Z",
       "kind": "paper"
@@ -5349,7 +5374,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T14:58:31.000Z",
       "kind": "paper"
@@ -5385,7 +5410,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T14:28:05.000Z",
       "kind": "paper"
@@ -5411,7 +5436,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T14:12:10.000Z",
       "kind": "paper"
@@ -5437,7 +5462,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T14:08:37.000Z",
       "kind": "paper"
@@ -5461,7 +5486,7 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T14:04:32.000Z",
       "kind": "paper"
@@ -5486,7 +5511,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T13:09:34.000Z",
       "kind": "paper"
@@ -5515,7 +5540,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T12:54:52.000Z",
       "kind": "paper"
@@ -5542,7 +5567,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T12:50:05.000Z",
       "kind": "paper"
@@ -5572,7 +5597,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T12:41:56.000Z",
       "kind": "paper"
@@ -5601,7 +5626,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T12:41:23.000Z",
       "kind": "paper"
@@ -5627,7 +5652,7 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T12:36:42.000Z",
       "kind": "paper"
@@ -5653,7 +5678,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T12:19:59.000Z",
       "kind": "paper"
@@ -5680,7 +5705,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T10:44:48.000Z",
       "kind": "paper"
@@ -5706,7 +5731,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T10:30:48.000Z",
       "kind": "paper"
@@ -5739,7 +5764,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T10:25:08.000Z",
       "kind": "paper"
@@ -5770,7 +5795,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T10:18:08.000Z",
       "kind": "paper"
@@ -5793,7 +5818,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T09:23:33.000Z",
       "kind": "paper"
@@ -5827,7 +5852,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T09:22:42.000Z",
       "kind": "paper"
@@ -5858,7 +5883,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T08:46:50.000Z",
       "kind": "paper"
@@ -5886,7 +5911,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T08:28:00.000Z",
       "kind": "paper"
@@ -5919,7 +5944,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T07:45:51.000Z",
       "kind": "paper"
@@ -5945,7 +5970,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T07:43:15.000Z",
       "kind": "paper"
@@ -5981,7 +6006,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T07:37:06.000Z",
       "kind": "paper"
@@ -6007,7 +6032,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-11-28T08:02:04.151Z",
+      "collectedAt": "2026-11-29T07:40:59.070Z",
       "dateVerified": true,
       "updatedAt": "2026-11-25T07:34:35.000Z",
       "kind": "paper"
@@ -7761,37 +7786,11 @@
       "dateVerified": true,
       "updatedAt": "2026-11-23T14:48:45.000Z",
       "kind": "paper"
-    },
-    {
-      "id": "paper-f772c0631868b4292fb8c3a1",
-      "title": "Object Count Generalization Is an Interface Problem: Warping a Frozen Skill Instead of Retraining It",
-      "date": "2026-11-23T14:38:50.000Z",
-      "category": "论文",
-      "summary": "Reinforcement learning policies for robot manipulation degrade when the number of objects N in the scene grows beyond the training range. This is a covariate shift that also changes the dimension of the state. We propose WAVE (Warping Actions and Views of an Expert), which extends a pretrained single-object skill to many objects without updating its weights. WAVE has three parts. First, a selection policy picks the one object the robot works on next. Second, a warping policy reads a local view of the scene around that object, whose size does not depend on N. It emits a multiplier and an offset for every quantity the skill reads and every action it outputs. Third, the skill acts under this affine warp. It is shown a scene that holds a single object, while the warp steers it around the objects it is not shown and edits the actions that are sent to the robot. Both the selection and warping policies are trained with PPO on the multi-object reward and use the skill as a black box, so WAVE i",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2611.30765",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Paul Mattes",
-        "Ayman Abdeldayem",
-        "Denis Shcherba",
-        "Wojciech Samek",
-        "Marc Toussaint"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "强化学习"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-11-24T10:04:16.231Z",
-      "dateVerified": true,
-      "updatedAt": "2026-11-23T14:38:50.000Z",
-      "kind": "paper"
     }
   ],
   "updateInfo": {
     "jobsAttemptAt": "2026-11-26T08:35:53.723Z",
-    "newsAttemptAt": "2026-11-28T08:02:04.151Z",
+    "newsAttemptAt": "2026-11-29T07:40:59.070Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
     "searchRequests": 6
   },
@@ -7799,9 +7798,9 @@
     "enabled": true,
     "intervalHours": 72,
     "nextRunAt": "2026-11-29T08:35:53.723Z",
-    "lastRunAt": "2026-11-28T08:02:04.151Z",
-    "lastFinishedAt": "2026-11-28T08:02:04.151Z",
-    "budgetDay": "2026-11-28",
+    "lastRunAt": "2026-11-29T07:40:59.070Z",
+    "lastFinishedAt": "2026-11-29T07:40:59.070Z",
+    "budgetDay": "2026-11-29",
     "budgetUsed": 6,
     "budgetLimit": 18,
     "hostRequired": false,
