@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:22:55.809Z",
+  "generatedAt": "2026-12-12T14:54:47.264Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -5160,26 +5160,26 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2026-12-11T15:22:55.809Z",
-      "lastSuccessAt": "2026-12-11T15:22:55.809Z",
-      "count": 0,
-      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
+      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "count": 1,
+      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-11T15:22:55.809Z",
-      "lastSuccessAt": "2026-12-11T15:22:55.809Z",
-      "count": 0,
-      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
+      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "count": 1,
+      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2026-12-11T15:22:55.809Z",
-      "lastSuccessAt": "2026-12-11T15:22:55.809Z",
+      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
+      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5187,8 +5187,8 @@
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2026-12-11T15:22:55.809Z",
-      "lastSuccessAt": "2026-12-11T15:22:55.809Z",
+      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
+      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5196,8 +5196,8 @@
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2026-12-11T15:22:55.809Z",
-      "lastSuccessAt": "2026-12-11T15:22:55.809Z",
+      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
+      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5205,17 +5205,17 @@
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2026-12-11T15:22:55.809Z",
-      "lastSuccessAt": "2026-12-11T15:22:55.809Z",
-      "count": 1,
-      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
+      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "count": 0,
+      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "arxiv",
       "name": "arXiv 论文",
       "state": "ok",
-      "lastAttemptAt": "2026-12-11T15:22:55.809Z",
-      "lastSuccessAt": "2026-12-11T15:22:55.809Z",
+      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
+      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
       "count": 39,
       "message": "本轮读取 39 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5223,13 +5223,37 @@
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-11T15:22:55.809Z",
-      "lastSuccessAt": "2026-12-11T15:22:55.809Z",
+      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
+      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
       "count": 1,
       "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     }
   ],
   "articles": [
+    {
+      "id": "article-832f017bf387eeb39ae60922",
+      "title": "935亿热钱与冷水:宇树成为具身智能最后一只神股?-36氪",
+      "date": "2026-12-11T14:00:00.000Z",
+      "category": "行业动态",
+      "summary": "# 935亿热钱与冷水:宇树成为具身智能最后一只神股?-36氪\n搜索\n项目推荐\n我要入驻\n城市合作\n# 935亿热钱与冷水:宇树成为具身智能最后一只神股?\n霞光AI实验室_·_ 2026年08月19日 08:30\n具身智能融资趋理性,资本转向场景与落地能力\n就在今天,宇树科技正式登陆科创板,成为A股“人形机器人第一股”。开盘报价1100元/股,相比150.80元的发行价暴涨629.44%,创下今年新股上市首日开盘涨幅的新高。\n这场资本市场的狂欢,也像是给持续升温的具身智能赛道,打上了一个醒目的注脚。\n根据IT桔子《2026年上半年中国具身智能领域投融资报告》,今年上半年国内具身智能领域共有322笔融资事件,融资总额达到935亿元;其中种子轮、天使轮、Pre-A轮等早期融资达到190笔,占全部融资事件的58.94%,体现资本依然愿意为尚未完全成熟的技术和初创团队下注。其中,融资额TOP 20的企业(如自变量机器人、智平方、千寻智能等)合计获得550亿元,占整个赛道融资总额的59%,表明大额资金正在快速向少数、头部项目集中。\nImage 2\n如果只看这些数字,具身智能似乎仍处在最狂热的时候。 [...] \n## 融资还在涨,资本却在换挡\n不过,第一张牌翻开,只是让市场看清了手里的牌,并不意味着胜负已经确定。今天胜率高的公司,到了下一阶段未必还会一直保持优势;反过来,现在看起来胜率没有那么高的公司,也可能随着技术突破或者场景进展重新追上来。等到下次在开牌时,市场还会重新做出判断。\n这场筛选会持续进行,也会沿着具身智能的产业链往更深处走。市场最早关注的是机器人本体,如今接近上市的几家企业中,很多也都是本体公司。随后,资本开始把注意力转向具身大脑;再往后,数据采集、触觉传感器等更细的环节,也陆续出现能够获得大额融资的公司。\n“这恰恰也说明资本和产业对具身智能的认识在一步一步往前走:投资人需要时间去理解,这个行业究竟有哪些问题,什么问题最重要,什么能力真正具有投资价值。”张云波表示。\n米妮也观察到了这个关键变化。他认为,具身智能赛道只要行业β还在,数据能够持续进入模型,模型效果理论",
+      "relevance": "",
+      "url": "https://m.36kr.com/p/3946347305817737",
+      "sourceName": "m.36kr.com",
+      "authors": [],
+      "topics": [
+        "VLA 与动作模型",
+        "世界模型"
+      ],
+      "highlights": [
+        "# 935亿热钱与冷水:宇树成为具身智能最后一只神股?-36氪\n搜索\n项目推荐\n我要入驻\n城市合作\n# 935亿热钱与冷水:宇树成为具身智能最后一只神股?",
+        "霞光AI实验室_·_ 2026年08月19日 08:30\n具身智能融资趋理性,资本转向场景与落地能力\n就在今天,宇树科技正式登陆科创板,成为A股“人形机器人第一股”。开盘报价1100元/股,相比150.80元的发行价暴涨629.44%,创下今年新股上市首日开盘涨幅的新高。",
+        "这场资本市场的狂欢,也像是给持续升温的具身智能赛道,打上了一个醒目的注脚。"
+      ],
+      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
     {
       "id": "paper-37ddd239a6618fbd0a9d3c3c",
       "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
@@ -5253,7 +5277,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T18:59:32.000Z",
       "kind": "paper"
@@ -5277,7 +5301,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T18:59:12.000Z",
       "kind": "paper"
@@ -5301,7 +5325,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T18:57:20.000Z",
       "kind": "paper"
@@ -5325,7 +5349,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T17:51:43.000Z",
       "kind": "paper"
@@ -5368,7 +5392,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T17:37:58.000Z",
       "kind": "paper"
@@ -5395,7 +5419,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T17:32:30.000Z",
       "kind": "paper"
@@ -5428,7 +5452,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T17:31:21.000Z",
       "kind": "paper"
@@ -5454,7 +5478,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T16:50:34.000Z",
       "kind": "paper"
@@ -5495,7 +5519,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T16:48:52.000Z",
       "kind": "paper"
@@ -5527,7 +5551,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T16:15:30.000Z",
       "kind": "paper"
@@ -5553,7 +5577,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T15:35:20.000Z",
       "kind": "paper"
@@ -5584,7 +5608,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T15:22:19.000Z",
       "kind": "paper"
@@ -5611,7 +5635,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T15:17:10.000Z",
       "kind": "paper"
@@ -5635,7 +5659,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T15:12:47.000Z",
       "kind": "paper"
@@ -5665,7 +5689,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T14:58:49.000Z",
       "kind": "paper"
@@ -5694,7 +5718,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T14:50:55.000Z",
       "kind": "paper"
@@ -5721,7 +5745,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T14:36:36.000Z",
       "kind": "paper"
@@ -5750,7 +5774,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T13:03:37.000Z",
       "kind": "paper"
@@ -5779,7 +5803,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T12:44:41.000Z",
       "kind": "paper"
@@ -5808,7 +5832,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T12:23:54.000Z",
       "kind": "paper"
@@ -5840,7 +5864,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T11:42:27.000Z",
       "kind": "paper"
@@ -5869,7 +5893,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T11:38:35.000Z",
       "kind": "paper"
@@ -5894,7 +5918,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T11:34:10.000Z",
       "kind": "paper"
@@ -5921,7 +5945,7 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T10:36:05.000Z",
       "kind": "paper"
@@ -5951,7 +5975,7 @@
       ],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T10:33:43.000Z",
       "kind": "paper"
@@ -5983,7 +6007,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T10:01:33.000Z",
       "kind": "paper"
@@ -6006,7 +6030,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T09:55:24.000Z",
       "kind": "paper"
@@ -6038,7 +6062,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T09:42:20.000Z",
       "kind": "paper"
@@ -6062,7 +6086,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T09:39:17.000Z",
       "kind": "paper"
@@ -6089,7 +6113,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T09:14:26.000Z",
       "kind": "paper"
@@ -6115,7 +6139,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T08:44:36.000Z",
       "kind": "paper"
@@ -6145,7 +6169,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T08:23:51.000Z",
       "kind": "paper"
@@ -6172,7 +6196,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:42:35.000Z",
       "kind": "paper"
@@ -6198,7 +6222,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:42:23.000Z",
       "kind": "paper"
@@ -6223,7 +6247,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:33:40.000Z",
       "kind": "paper"
@@ -6248,7 +6272,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:31:43.000Z",
       "kind": "paper"
@@ -6277,7 +6301,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:25:13.000Z",
       "kind": "paper"
@@ -6303,7 +6327,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:06:31.000Z",
       "kind": "paper"
@@ -6330,7 +6354,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T06:50:20.000Z",
       "kind": "paper"
@@ -6350,7 +6374,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-11T15:22:55.809Z",
+      "collectedAt": "2026-12-12T14:54:47.264Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -8069,31 +8093,11 @@
       "dateVerified": true,
       "updatedAt": "2026-12-08T13:00:45.000Z",
       "kind": "paper"
-    },
-    {
-      "id": "paper-d7dfe07e55377472f0b7cf14",
-      "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
-      "date": "2026-12-08T12:23:27.000Z",
-      "category": "论文",
-      "summary": "For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing approaches often struggle to combine low-level hardware descriptions with high-level multi-agent reasoning and human-understandable explainability. In this paper, we present a consolidated view of previous contributions that together form a neurosymbolic framework integrating hardware grounding, formal Description Logic reasoning, and explanation verbalization into an end-to-end affordance pipeline. First, raw robot hardware descriptions are automatically abstracted through an Large Language Model (LLM)-guided pipeline into a populated knowledge graph to capture embodiment morphology. Second, cascaded ontological rules and matching pa",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.13060",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Bastien Dussard",
-        "Guillaume Sarthou"
-      ],
-      "topics": [],
-      "highlights": [],
-      "collectedAt": "2026-12-09T11:40:44.765Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-08T12:23:27.000Z",
-      "kind": "paper"
     }
   ],
   "updateInfo": {
     "jobsAttemptAt": "2026-12-10T14:35:28.627Z",
-    "newsAttemptAt": "2026-12-11T15:22:55.809Z",
+    "newsAttemptAt": "2026-12-12T14:54:47.264Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
     "searchRequests": 6
   },
@@ -8101,9 +8105,9 @@
     "enabled": true,
     "intervalHours": 72,
     "nextRunAt": "2026-12-13T14:35:28.627Z",
-    "lastRunAt": "2026-12-11T15:22:55.809Z",
-    "lastFinishedAt": "2026-12-11T15:22:55.809Z",
-    "budgetDay": "2026-12-11",
+    "lastRunAt": "2026-12-12T14:54:47.264Z",
+    "lastFinishedAt": "2026-12-12T14:54:47.264Z",
+    "budgetDay": "2026-12-12",
     "budgetUsed": 6,
     "budgetLimit": 18,
     "hostRequired": false,
