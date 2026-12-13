@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T14:54:47.264Z",
+  "generatedAt": "2026-12-13T13:36:03.948Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -5160,8 +5160,8 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
-      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "lastAttemptAt": "2026-12-13T13:36:03.948Z",
+      "lastSuccessAt": "2026-12-13T13:36:03.948Z",
       "count": 1,
       "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5169,17 +5169,17 @@
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
-      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
-      "count": 1,
-      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-13T13:36:03.948Z",
+      "lastSuccessAt": "2026-12-13T13:36:03.948Z",
+      "count": 0,
+      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
-      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "lastAttemptAt": "2026-12-13T13:36:03.948Z",
+      "lastSuccessAt": "2026-12-13T13:36:03.948Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5187,8 +5187,8 @@
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
-      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "lastAttemptAt": "2026-12-13T13:36:03.948Z",
+      "lastSuccessAt": "2026-12-13T13:36:03.948Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5196,8 +5196,8 @@
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
-      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "lastAttemptAt": "2026-12-13T13:36:03.948Z",
+      "lastSuccessAt": "2026-12-13T13:36:03.948Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5205,17 +5205,17 @@
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
-      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
-      "count": 0,
-      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-13T13:36:03.948Z",
+      "lastSuccessAt": "2026-12-13T13:36:03.948Z",
+      "count": 2,
+      "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "arxiv",
       "name": "arXiv 论文",
       "state": "ok",
-      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
-      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "lastAttemptAt": "2026-12-13T13:36:03.948Z",
+      "lastSuccessAt": "2026-12-13T13:36:03.948Z",
       "count": 39,
       "message": "本轮读取 39 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5223,8 +5223,8 @@
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-12T14:54:47.264Z",
-      "lastSuccessAt": "2026-12-12T14:54:47.264Z",
+      "lastAttemptAt": "2026-12-13T13:36:03.948Z",
+      "lastSuccessAt": "2026-12-13T13:36:03.948Z",
       "count": 1,
       "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     }
@@ -5277,7 +5277,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T18:59:32.000Z",
       "kind": "paper"
@@ -5301,7 +5301,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T18:59:12.000Z",
       "kind": "paper"
@@ -5325,7 +5325,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T18:57:20.000Z",
       "kind": "paper"
@@ -5349,7 +5349,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T17:51:43.000Z",
       "kind": "paper"
@@ -5392,7 +5392,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T17:37:58.000Z",
       "kind": "paper"
@@ -5419,7 +5419,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T17:32:30.000Z",
       "kind": "paper"
@@ -5452,7 +5452,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T17:31:21.000Z",
       "kind": "paper"
@@ -5478,7 +5478,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T16:50:34.000Z",
       "kind": "paper"
@@ -5519,7 +5519,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T16:48:52.000Z",
       "kind": "paper"
@@ -5551,7 +5551,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T16:15:30.000Z",
       "kind": "paper"
@@ -5577,7 +5577,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T15:35:20.000Z",
       "kind": "paper"
@@ -5608,7 +5608,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T15:22:19.000Z",
       "kind": "paper"
@@ -5635,7 +5635,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T15:17:10.000Z",
       "kind": "paper"
@@ -5659,7 +5659,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T15:12:47.000Z",
       "kind": "paper"
@@ -5689,7 +5689,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T14:58:49.000Z",
       "kind": "paper"
@@ -5718,7 +5718,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T14:50:55.000Z",
       "kind": "paper"
@@ -5745,7 +5745,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T14:36:36.000Z",
       "kind": "paper"
@@ -5774,7 +5774,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T13:03:37.000Z",
       "kind": "paper"
@@ -5803,7 +5803,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T12:44:41.000Z",
       "kind": "paper"
@@ -5832,7 +5832,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T12:23:54.000Z",
       "kind": "paper"
@@ -5864,7 +5864,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T11:42:27.000Z",
       "kind": "paper"
@@ -5893,7 +5893,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T11:38:35.000Z",
       "kind": "paper"
@@ -5918,7 +5918,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T11:34:10.000Z",
       "kind": "paper"
@@ -5945,7 +5945,7 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T10:36:05.000Z",
       "kind": "paper"
@@ -5975,7 +5975,7 @@
       ],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T10:33:43.000Z",
       "kind": "paper"
@@ -6007,7 +6007,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T10:01:33.000Z",
       "kind": "paper"
@@ -6030,7 +6030,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T09:55:24.000Z",
       "kind": "paper"
@@ -6062,7 +6062,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T09:42:20.000Z",
       "kind": "paper"
@@ -6086,7 +6086,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T09:39:17.000Z",
       "kind": "paper"
@@ -6113,7 +6113,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T09:14:26.000Z",
       "kind": "paper"
@@ -6139,7 +6139,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T08:44:36.000Z",
       "kind": "paper"
@@ -6169,7 +6169,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T08:23:51.000Z",
       "kind": "paper"
@@ -6196,7 +6196,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:42:35.000Z",
       "kind": "paper"
@@ -6222,7 +6222,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:42:23.000Z",
       "kind": "paper"
@@ -6247,7 +6247,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:33:40.000Z",
       "kind": "paper"
@@ -6272,7 +6272,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:31:43.000Z",
       "kind": "paper"
@@ -6301,7 +6301,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:25:13.000Z",
       "kind": "paper"
@@ -6327,7 +6327,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T07:06:31.000Z",
       "kind": "paper"
@@ -6354,7 +6354,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": "2026-12-10T06:50:20.000Z",
       "kind": "paper"
@@ -6374,7 +6374,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-12T14:54:47.264Z",
+      "collectedAt": "2026-12-13T13:36:03.948Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -6891,6 +6891,29 @@
       "dateVerified": true,
       "updatedAt": "2026-12-09T13:03:49.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-2ac58c161a92ae532e8ef715",
+      "title": "Dex-DAgger · Correcting Dexterous Hand Policies",
+      "date": "2026-12-09T13:00:00.000Z",
+      "category": "硬件与落地",
+      "summary": "# Dex-DAgger\n## Overview\n### Abstract\nDex-DAgger leverages compliance control to render policy-intention and environment-contact feedback through an active glove. The human can thus correct the hand while the policy keeps running, and return toward it before hand-back. The 16-degree-of-freedom glove is kinematically matched to joints of the target robot hand and synchronized to the running policy. [...] \n## Method\n### Control details Signals, the command, and the two feedback torques\n`q`π from current observations. Corrections act on the hand only, not on the arm: during an intervention the policy keeps commanding the little finger and the rest of the robot, and the robot thumb’s MP abduction joint holds its last commanded angle until hand-back.\n2. #### Policy-intention feedback [...] \nWhen the human intervenes, the glove commands the robot hand, the policy keeps running, and the glove’s",
+      "relevance": "",
+      "url": "https://research.nvidia.com/labs/gear/dex-dagger",
+      "sourceName": "research.nvidia.com",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手"
+      ],
+      "highlights": [
+        "The 16-degree-of-freedom glove is kinematically matched to joints of the target robot hand and synchronized to the running policy.",
+        "Corrections act on the hand only, not on the arm: during an intervention the policy keeps commanding the little finger and the rest of the robot, and the robot thumb’s MP abduction joint holds its last commanded angle un",
+        "#### Policy-intention feedback [...] \nWhen the human intervenes, the glove commands the robot hand, the policy keeps running, and the glove’s compliance controller renders two joint torques: policy-intention feedback, a "
+      ],
+      "collectedAt": "2026-12-13T13:36:03.948Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-25805bf8dde48d18e076d2c9",
@@ -8065,39 +8088,11 @@
       "dateVerified": true,
       "updatedAt": "2026-12-08T13:46:56.000Z",
       "kind": "paper"
-    },
-    {
-      "id": "paper-40ca148f9c39f1b81c179758",
-      "title": "LOD-Grasp: Language-Aligned Diffusion with Part-Orientation Conditioning for Task-Oriented Grasping",
-      "date": "2026-12-08T13:00:45.000Z",
-      "category": "论文",
-      "summary": "Task-oriented grasping requires more than physical stability: for many tools, contacting the wrong functional part or adopting an incompatible orientation can render a stable grasp unusable. However, existing language-guided methods mainly infer grasp regions, while task-relevant orientations are obtained from demonstrations, retrieval, or post-hoc filtering, limiting explicit language control. We formulate this problem as language-guided 6-DoF grasp generation jointly conditioned on the target functional part and task-relevant orientation. In this paper, we propose LOD-Grasp (Language-Aligned Part-Orientation-Conditioned Diffusion for Grasping), a two-stage framework that first learns a controllable grasp prior from structured part-orientation descriptions through conditional diffusion with explicit direction guidance. It then uses a LoRA-adapted LLM to map free-form task instructions into the learned condition space. We also introduce POAGraspNet, a dataset containing 205 object inst",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.13117",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Yupeng Zhou",
-        "Deyun Qin",
-        "Hanqian Luo",
-        "Zezhi Liu",
-        "Shuaijie Li",
-        "Yongchun Fang"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "仿真与迁移",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-09T11:40:44.765Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-08T13:00:45.000Z",
-      "kind": "paper"
     }
   ],
   "updateInfo": {
     "jobsAttemptAt": "2026-12-10T14:35:28.627Z",
-    "newsAttemptAt": "2026-12-12T14:54:47.264Z",
+    "newsAttemptAt": "2026-12-13T13:36:03.948Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
     "searchRequests": 6
   },
@@ -8105,9 +8100,9 @@
     "enabled": true,
     "intervalHours": 72,
     "nextRunAt": "2026-12-13T14:35:28.627Z",
-    "lastRunAt": "2026-12-12T14:54:47.264Z",
-    "lastFinishedAt": "2026-12-12T14:54:47.264Z",
-    "budgetDay": "2026-12-12",
+    "lastRunAt": "2026-12-13T13:36:03.948Z",
+    "lastFinishedAt": "2026-12-13T13:36:03.948Z",
+    "budgetDay": "2026-12-13",
     "budgetUsed": 6,
     "budgetLimit": 18,
     "hostRequired": false,
