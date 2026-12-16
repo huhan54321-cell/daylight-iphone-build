@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T19:39:09.976Z",
+  "generatedAt": "2026-12-16T11:48:05.814Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -5797,26 +5797,26 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2026-12-15T19:39:09.976Z",
-      "lastSuccessAt": "2026-12-15T19:39:09.976Z",
-      "count": 0,
-      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-16T11:48:05.814Z",
+      "lastSuccessAt": "2026-12-16T11:48:05.814Z",
+      "count": 4,
+      "message": "本轮读取 4 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-15T19:39:09.976Z",
-      "lastSuccessAt": "2026-12-15T19:39:09.976Z",
-      "count": 0,
-      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-16T11:48:05.814Z",
+      "lastSuccessAt": "2026-12-16T11:48:05.814Z",
+      "count": 1,
+      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2026-12-15T19:39:09.976Z",
-      "lastSuccessAt": "2026-12-15T19:39:09.976Z",
+      "lastAttemptAt": "2026-12-16T11:48:05.814Z",
+      "lastSuccessAt": "2026-12-16T11:48:05.814Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5824,8 +5824,8 @@
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2026-12-15T19:39:09.976Z",
-      "lastSuccessAt": "2026-12-15T19:39:09.976Z",
+      "lastAttemptAt": "2026-12-16T11:48:05.814Z",
+      "lastSuccessAt": "2026-12-16T11:48:05.814Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5833,8 +5833,8 @@
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2026-12-15T19:39:09.976Z",
-      "lastSuccessAt": "2026-12-15T19:39:09.976Z",
+      "lastAttemptAt": "2026-12-16T11:48:05.814Z",
+      "lastSuccessAt": "2026-12-16T11:48:05.814Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -5842,54 +5842,35 @@
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2026-12-15T19:39:09.976Z",
-      "lastSuccessAt": "2026-12-15T19:39:09.976Z",
-      "count": 2,
-      "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-16T11:48:05.814Z",
+      "lastSuccessAt": "2026-12-16T11:48:05.814Z",
+      "count": 1,
+      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "arxiv",
       "name": "arXiv 论文",
-      "state": "ok",
-      "lastAttemptAt": "2026-12-15T19:39:09.976Z",
+      "state": "error",
+      "lastAttemptAt": "2026-12-16T11:48:05.814Z",
       "lastSuccessAt": "2026-12-15T19:39:09.976Z",
-      "count": 36,
-      "message": "本轮读取 36 条公开记录；原页日期与核查状态分别保留。"
+      "count": 0,
+      "message": "来源请求未完成，保留已有记录；下次定时任务重试。"
     },
     {
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-15T19:39:09.976Z",
-      "lastSuccessAt": "2026-12-15T19:39:09.976Z",
+      "lastAttemptAt": "2026-12-16T11:48:05.814Z",
+      "lastSuccessAt": "2026-12-16T11:48:05.814Z",
       "count": 2,
       "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     }
   ],
   "articles": [
     {
-      "id": "article-b0322f4778df8572a9539599",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "date": "2026-12-15T15:47:52.000Z",
-      "category": "开源工具",
-      "summary": "",
-      "relevance": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "sourceName": "huggingface.co",
-      "authors": [],
-      "topics": [
-        "仿真与迁移"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-15T19:39:09.976Z",
-      "dateVerified": true,
-      "updatedAt": null,
-      "kind": "news"
-    },
-    {
       "id": "article-caf5a209cec01d7836cc4cc3",
       "title": "State of Robot VLA/WAM Research at ICLR 2027 | NVIDIA Seattle Robotics Lab",
-      "date": "2026-12-14T19:00:00.000Z",
+      "date": "2026-12-16T08:00:00.000Z",
       "category": "硬件与落地",
       "summary": "# State of Robot VLA/WAM Research at ICLR 2027\n## Part 3: The Research Trends, One by One\n### Cross-Embodiment Learning\nFor example, EgoScale mid-trains VLAs on 20k hours of egocentric human data and aligns hand-action spaces with robotic hands in a small mid-training phase before robotics-only fine-tuning. Scaling from 1k to 20k hours shows clear improvement for downstream dexterous task performance, with average task completion rising from 0.30 to 0.71. Without the mid-training stage of aligning these two embodiments, performance drops drastically. [...] \n## References\n### Show all 195 referencesHide all 195 references\n148. ICLR Blog. \"A Retrospective on the ICLR 2026 Review Process.\" March 2026. blog\n149. Zheng, Ruijie, et al. \"EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data.\" arXiv 2026. paper\n150. Wang, Ye, et al. \"Ego2Robot: Scalable Robot Data Synthesis",
       "relevance": "",
@@ -5906,7 +5887,26 @@
         "Scaling from 1k to 20k hours shows clear improvement for downstream dexterous task performance, with average task completion rising from 0.30 to 0.71.",
         "\"EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data.\" arXiv 2026."
       ],
-      "collectedAt": "2026-12-15T19:39:09.976Z",
+      "collectedAt": "2026-12-16T11:48:05.814Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
+      "id": "article-b0322f4778df8572a9539599",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "date": "2026-12-15T15:47:52.000Z",
+      "category": "开源工具",
+      "summary": "",
+      "relevance": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "sourceName": "huggingface.co",
+      "authors": [],
+      "topics": [
+        "仿真与迁移"
+      ],
+      "highlights": [],
+      "collectedAt": "2026-12-16T11:48:05.814Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -8710,7 +8710,7 @@
   ],
   "updateInfo": {
     "jobsAttemptAt": "2026-12-14T14:29:58.573Z",
-    "newsAttemptAt": "2026-12-15T19:39:09.976Z",
+    "newsAttemptAt": "2026-12-16T11:48:05.814Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
     "searchRequests": 6
   },
@@ -8718,8 +8718,8 @@
     "enabled": true,
     "intervalHours": 72,
     "nextRunAt": "2026-12-17T14:29:58.573Z",
-    "lastRunAt": "2026-12-15T19:39:09.976Z",
-    "lastFinishedAt": "2026-12-15T19:39:09.976Z",
+    "lastRunAt": "2026-12-16T11:48:05.814Z",
+    "lastFinishedAt": "2026-12-16T11:48:05.814Z",
     "budgetDay": "2026-12-16",
     "budgetUsed": 6,
     "budgetLimit": 18,
