@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T06:51:02.045Z",
+  "generatedAt": "2026-12-23T06:14:55.443Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -7215,17 +7215,17 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2026-12-22T06:51:02.045Z",
-      "lastSuccessAt": "2026-12-22T06:51:02.045Z",
-      "count": 2,
-      "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-23T06:14:55.443Z",
+      "lastSuccessAt": "2026-12-23T06:14:55.443Z",
+      "count": 3,
+      "message": "本轮读取 3 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-22T06:51:02.045Z",
-      "lastSuccessAt": "2026-12-22T06:51:02.045Z",
+      "lastAttemptAt": "2026-12-23T06:14:55.443Z",
+      "lastSuccessAt": "2026-12-23T06:14:55.443Z",
       "count": 1,
       "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7233,8 +7233,8 @@
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2026-12-22T06:51:02.045Z",
-      "lastSuccessAt": "2026-12-22T06:51:02.045Z",
+      "lastAttemptAt": "2026-12-23T06:14:55.443Z",
+      "lastSuccessAt": "2026-12-23T06:14:55.443Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7242,8 +7242,8 @@
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2026-12-22T06:51:02.045Z",
-      "lastSuccessAt": "2026-12-22T06:51:02.045Z",
+      "lastAttemptAt": "2026-12-23T06:14:55.443Z",
+      "lastSuccessAt": "2026-12-23T06:14:55.443Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7251,8 +7251,8 @@
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2026-12-22T06:51:02.045Z",
-      "lastSuccessAt": "2026-12-22T06:51:02.045Z",
+      "lastAttemptAt": "2026-12-23T06:14:55.443Z",
+      "lastSuccessAt": "2026-12-23T06:14:55.443Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7260,31 +7260,52 @@
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2026-12-22T06:51:02.045Z",
-      "lastSuccessAt": "2026-12-22T06:51:02.045Z",
-      "count": 0,
-      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-23T06:14:55.443Z",
+      "lastSuccessAt": "2026-12-23T06:14:55.443Z",
+      "count": 2,
+      "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "arxiv",
       "name": "arXiv 论文",
-      "state": "ok",
-      "lastAttemptAt": "2026-12-22T06:51:02.045Z",
+      "state": "error",
+      "lastAttemptAt": "2026-12-23T06:14:55.443Z",
       "lastSuccessAt": "2026-12-22T06:51:02.045Z",
-      "count": 39,
-      "message": "本轮读取 39 条公开记录；原页日期与核查状态分别保留。"
+      "count": 0,
+      "message": "来源请求未完成，保留已有记录；下次定时任务重试。"
     },
     {
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-22T06:51:02.045Z",
-      "lastSuccessAt": "2026-12-22T06:51:02.045Z",
+      "lastAttemptAt": "2026-12-23T06:14:55.443Z",
+      "lastSuccessAt": "2026-12-23T06:14:55.443Z",
       "count": 2,
       "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     }
   ],
   "articles": [
+    {
+      "id": "article-ede0ba30e7614f417ec0ca75",
+      "title": "热钱退去,具身智能回归商业现实-36氪",
+      "date": "2026-12-21T21:00:00.000Z",
+      "category": "行业动态",
+      "summary": "# 热钱退去,具身智能回归商业现实-36氪\n* 直播 \n* 视频 \n* 专题 \n* 活动 \n搜索\n项目推荐\n我要入驻\n城市合作\n# 热钱退去,具身智能回归商业现实\n36氪的朋友们_·_ 2026年12月22日 21:21\n2027年会是具身智能洗牌年,在模型和数据上不投入的整机厂商,会有越来越大的危机感。\n“上半年站在光里,现在是光着身体站着。”12月份一场圆桌沙龙上,睿恩智能体联合创始人王亚军用这句话概括具身智能这一年的冷热切换。\n融资数据也印证了王亚军的感受。据IT桔子数据统计,2026年上半年,国内具身智能融资322笔、总额935亿元,较2025年同期增长约5倍,半年融资额就超过2025年全年。其中,6月具身智能行业融资55起,单月融资额达到峰值,为308.92亿元。\n下半年情况急转直下,10月降至101.05亿元,11月进一步跌到67.2亿元。有媒体报道称,部分具身头部企业的老股转让报价已降至上一轮估值的6.5折至8折。\n银河通用创始人王鹤向经济观察报表示,2027年会是具身智能洗牌年。他认为,在模型和数据上不投入的整机厂商,会有越来越大的危机感。 [...] 大晓机器人董事长王晓刚认为,那些只在实验室里做模型、不具备商业化能力,或者商业化比较慢的公司,会面临比较大的风险。\n## 骤热到骤冷\n今年3月,一家头部具身智能公司刚完成10亿元融资,4月又融到10亿元。这家公司对接投融资的人士当时告诉记者,一些他们“想都不敢想”的顶级投资机构,主动找上门想要投资。\n今年上半年,具身智能行业出现了多笔超过10亿元的融资。一家具身智能公司的创始人向记者调侃:单轮融不到10亿,都不好意思官宣。那时融资主动权掌握在具身公司手中,有的具身项目融资时就要求机构承诺参与下一轮融资,下一轮估值可能翻倍。还有的具身公司成立几个月,估值就达10亿美元。\n今年7月,具身智能行业融资额较6月就有所下降。\n不过,当时具身智能的热潮还没有彻底消退。在7月世界人工智能大会(WAIC)的一场投融资论坛上,台上发言的投资人主要谈论的话题仍是具身。BAI资本合伙人汪天凡当时也在关注具身,他告诉记者,今年希",
+      "relevance": "",
+      "url": "https://www.36kr.com/p/4123252001804550",
+      "sourceName": "www.36kr.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [
+        "# 热钱退去,具身智能回归商业现实-36氪\n* 直播 \n* 视频 \n* 专题 \n* 活动 \n搜索\n项目推荐\n我要入驻\n城市合作\n# 热钱退去,具身智能回归商业现实\n36氪的朋友们_·_ 2026年12月22日 21:21\n2027年会是具身智能洗牌年,在模型和数据上不投入的整机厂商,会有越来越大的危机感。",
+        "“上半年站在光里,现在是光着身体站着。”12月份一场圆桌沙龙上,睿恩智能体联合创始人王亚军用这句话概括具身智能这一年的冷热切换。",
+        "融资数据也印证了王亚军的感受。据IT桔子数据统计,2026年上半年,国内具身智能融资322笔、总额935亿元,较2025年同期增长约5倍,半年融资额就超过2025年全年。其中,6月具身智能行业融资55起,单月融资额达到峰值,为308.92亿元。"
+      ],
+      "collectedAt": "2026-12-23T06:14:55.443Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
     {
       "id": "paper-fb225ddb02e2ff2110d9d3e1",
       "title": "A Recursive Self-Improving Harness for Training-Free Generalist Navigation",
@@ -8243,6 +8264,52 @@
       "kind": "paper"
     },
     {
+      "id": "article-bfeba4a6ccfa3543fccdf6af",
+      "title": "2025具身智能产业寒冬生存指南 破局发展全攻略",
+      "date": "2026-12-20T06:00:00.000Z",
+      "category": "行业动态",
+      "summary": "# 具身寒冬“画饼”指南\n进入2026年底,具身智能公司的高管频繁露面,发布会一场接一场地密集召开,丝毫看不出行业降温的痕迹。\n但细看各家具身公司的宣传话术,已经明显转向。本体公司不再只争谁是销量第一了,具身大脑公司也不再只谈泛化了,几乎所有人都把重点放在了“落地”上;高校系背景加上教授创业在2025年之前还是具身行业最“卖座”的故事,但现在也成了不少投资人口中的投资“禁忌”。\n一位国内头部具身模型公司的员工告诉「定焦One」,他所在的场景落地小组之前一直是公司里最没存在感的业务组之一,从不加班。但是到了国庆假期之后,整个组变成公司里最忙的,每天加班加点地赶项目,为年底发布会上的场景落地展示做准备。\n一家做人形机器人关节模组的公司融资融到了C++++轮,一位具身智能领域的投资人告诉「定焦One」,通常进入D轮融资就意味着已经进入大规模商业落地阶段,商业化没进展就只能在上一轮一直“+”,这种现象在今年下半年的具身领域非常常见。\n这些现象的背后,是行业融资环境快速降温、大语言模型“降维打击”具身大脑背景下各家公司的真实处境。 [...] 今年上半年,国内具身智能融资总额超过900亿元,估值超过百亿元的企业超过20家,到了8月,单月融资总额还有320亿元,但10月开始情况急转直下,单月融资金额降到111亿元,11月进一步下降到67亿元。融资环境收紧的同时,OpenAI、Anthropic等大语言模型公司自9月起发布的新模型开始展现出空间理解能力,直接打破了具身大脑的叙事逻辑。\n就连宇树科技创始人王兴兴都坦言,“明年GPT-7出来,可能直接把具身智能问题打穿。”\n多重因素叠加下,量产、出货量、通用大脑、场景泛化这些具身行业讲了一年多的故事,已经不再能打动投资人。但对于需要长期投入、短期又难以盈利的具身公司而言,还想继续补充弹药,就得向投资人解释,自己的生意还有多大的想象空间,并且融资环境越是收紧,越要拿出足够吸引人的“大饼”。\n新的故事由此出现。本体公司开始强调部署、落地和工时,数据公司开始讲述大模型厂商带来的新订单,具身大脑公司则更多地强调端侧推理速度、精细操作、真实数据和分",
+      "relevance": "",
+      "url": "https://eu.36kr.com/zh/p/4121267981619465",
+      "sourceName": "eu.36kr.com",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手"
+      ],
+      "highlights": [
+        "# 具身寒冬“画饼”指南\n进入2026年底,具身智能公司的高管频繁露面,发布会一场接一场地密集召开,丝毫看不出行业降温的痕迹。",
+        "但细看各家具身公司的宣传话术,已经明显转向。本体公司不再只争谁是销量第一了,具身大脑公司也不再只谈泛化了,几乎所有人都把重点放在了“落地”上;高校系背景加上教授创业在2025年之前还是具身行业最“卖座”的故事,但现在也成了不少投资人口中的投资“禁忌”。",
+        "一位国内头部具身模型公司的员工告诉「定焦One」,他所在的场景落地小组之前一直是公司里最没存在感的业务组之一,从不加班。但是到了国庆假期之后,整个组变成公司里最忙的,每天加班加点地赶项目,为年底发布会上的场景落地展示做准备。"
+      ],
+      "collectedAt": "2026-12-23T06:14:55.443Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
+      "id": "article-39556fe1ceb8b31b34aa3ad6",
+      "title": "宇树机器人核心供应商启动IPO进程 产业链上市布局迎来新进展",
+      "date": "2026-12-20T06:00:00.000Z",
+      "category": "行业动态",
+      "summary": "# 宇树供应商要IPO了\n## 95后造灵巧手,曾账上告急,被英伟达、宇树看上了\n相比于上一代产品,Wuji Hand 2重点在反向驱动能力、结构稳定性、复杂真实场景操作表现上进行升级。整机不足600克,拥有20个主动自由度,人手可轻松掰动其手指,操作十分顺滑灵活。\n舞肌开始进入头部公司的合作体系,今年10月,英伟达与德国机器人企业Agile Robots联合推出人形机器人参考平台Agile ONE SN。该平台展示的机器人本体,配备正是两只Wuji Hand 2五指机械手。同一时间的宇树生态大会上,Unitree G1人形机器人搭载的,也是WUJI Hand 2。据官方披露,舞肌已是海内外多家头部人形机器人、AI大模型厂商的硬件合作伙伴。\nWUJI Hand 2亮相宇树生态大会\n眼下正值具身浪潮最汹涌的风口。时不我待,这位95后也带领团队来到IPO门口。\n## 投资人排队赶来\n前不久的投资界SuperLink大会上,多位具身投资人聊起舞肌。 [...] \n## IPO赛跑,轮到洗牌了\n如果说,具身智能是全球未来产业的皇冠,那灵巧手无疑是当中最闪耀的一颗明珠。据咨询机构高工产业研究院(GGII)数据,灵巧手价格约占人形机器人整机成本的20%~25%,是整机中价值最高、结构最精密的零部件之一。\n如今,这里跑出一个个IPO。\n数月前,灵心巧手被传出已经启动港股IPO筹备,计划在2027年向港交所递交申报材料。成立仅三年,灵心巧手创始人周永出自华中科技大学少年班。今年4月B+轮融资后,灵心巧手估值就突破200亿元。此前路透社报道,灵心巧手将在下一轮融资中寻求60亿美元(超400亿元)估值。\n大寰机器人已向深圳证监局办理上市辅导备案登记。成立于2016年,大寰机器人总部位于深圳南山,创始人孙杰师从学术泰斗戴建生教授。专注灵巧手,大寰机器人身后集结了IDG资本、字节跳动、君联资本、启明创投等明星机构身影。\n如果把视野进一步放大,具身智能上市队伍更为壮观。 [...] 大家都希望拿到下一个名额,但IPO之路愈发拥挤。根据港交所11月底披露的数据,年内港交所合计处理公司类上市申请94",
+      "relevance": "",
+      "url": "https://eu.36kr.com/zh/p/4120336121319685",
+      "sourceName": "eu.36kr.com",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手"
+      ],
+      "highlights": [
+        "# 宇树供应商要IPO了\n## 95后造灵巧手,曾账上告急,被英伟达、宇树看上了\n相比于上一代产品,Wuji Hand 2重点在反向驱动能力、结构稳定性、复杂真实场景操作表现上进行升级。整机不足600克,拥有20个主动自由度,人手可轻松掰动其手指,操作十分顺滑灵活。",
+        "舞肌开始进入头部公司的合作体系,今年10月,英伟达与德国机器人企业Agile Robots联合推出人形机器人参考平台Agile ONE SN。该平台展示的机器人本体,配备正是两只Wuji Hand 2五指机械手。同一时间的宇树生态大会上,Unitree G1人形机器人搭载的,也是WUJI Hand 2。据官方披露,舞肌已是海内外多家头部人形机器人、AI大模型厂商的硬件合作伙伴。",
+        "WUJI Hand 2亮相宇树生态大会\n眼下正值具身浪潮最汹涌的风口。时不我待,这位95后也带领团队来到IPO门口。"
+      ],
+      "collectedAt": "2026-12-23T06:14:55.443Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
       "id": "paper-1cd8097fbe56f45e0bd93893",
       "title": "Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation",
       "date": "2026-12-20T05:58:56.000Z",
@@ -8382,7 +8449,7 @@
     {
       "id": "article-f4e759d709ea990bc97c88c5",
       "title": "Humanoid Robot Learning Intern, Isaac Loco-Manipulation - 2027 | NVIDIA Corporation",
-      "date": "2026-12-19T05:00:00.000Z",
+      "date": "2026-12-19T06:00:00.000Z",
       "category": "硬件与落地",
       "summary": "Army National Guard\"}, {\"value\": \"United States Army Reserve\", \"label\": \"United States Army Reserve\"}, {\"value\": \"United States Marine Corps\", \"label\": \"United States Marine Corps\"}, {\"value\": \"United States Marine Corps Reserve\", \"label\": \"United States Marine Corps Reserve\"}, {\"value\": \"United States Navy\", \"label\": \"United States Navy\"}, {\"value\": \"United States Navy Reserve\", \"label\": \"United States Navy Reserve\"}, {\"value\": \"United States Air Force\", \"label\": \"United States Air Force\"}, [...] \"E-8\"}, {\"value\": \"E-9\", \"label\": \"E-9\"}, {\"value\": \"O-1\", \"label\": \"O-1\"}, {\"value\": \"O-2\", \"label\": \"O-2\"}, {\"value\": \"O-3\", \"label\": \"O-3\"}, {\"value\": \"O-4\", \"label\": \"O-4\"}, {\"value\": \"O-5\", \"label\": \"O-5\"}, {\"value\": \"O-6\", \"label\": \"O-6\"}, {\"value\": \"O-7\", \"label\": \"O-7\"}, {\"value\": \"O-8\", \"label\": \"O-8\"}, {\"value\": \"O-9\", \"label\": \"O-9\"}, {\"value\": \"O-10\", \"label\": \"O-10\"}, {\"value\": \"W-",
       "relevance": "",
@@ -8394,7 +8461,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-21T05:53:41.676Z",
+      "collectedAt": "2026-12-23T06:14:55.443Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9489,7 +9556,7 @@
         "[...] \n### Cross-Embodiment Learning\n### Cross-Embodiment Learning#\nLAP overview: a vision-language model is trained with a cross-entropy loss on low-level actions written as text tokens, compared to FAST tokens for π0.5",
         "\"Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation (ERVLA).\" arXiv 2026."
       ],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
+      "collectedAt": "2026-12-23T06:14:55.443Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9999,101 +10066,11 @@
       "dateVerified": true,
       "updatedAt": "2026-12-17T15:51:15.000Z",
       "kind": "paper"
-    },
-    {
-      "id": "paper-472d8004be2264fc8ff9c37e",
-      "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
-      "date": "2026-12-17T15:29:04.000Z",
-      "category": "论文",
-      "summary": "Human motion capture datasets, long used in computer graphics and animation, are now essential resources for humanoid robot learning. By retargeting human motions to robots and training them to track these motions, humanoid robots can perform diverse, natural human-like movements, including locomotion, sports, and object interaction. Motion capture datasets have recently also been released to support humanoid robot learning. However, existing human motion datasets primarily focus on whole-body motion and cover only a limited range of motion categories. We present MOTIF, a language-annotated motion capture dataset with integrated finger motion. MOTIF contains 7,620 motion clips (65.7 hours), including finger data. To support both computer animation and humanoid robot learning, we release the motions in BVH, SMPL-X, and Unitree G1 formats. We describe challenges in converting between these formats and present two solutions: rotation repair for BVH-to-SMPL-X conversion and T-pose continua",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.28923",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Jooyoung Bae",
-        "Kyung-Rok Rho",
-        "Chaeyoung Lee",
-        "Seong-Woo Kim"
-      ],
-      "topics": [
-        "数据与评测",
-        "运动控制"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-20T05:16:54.325Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-17T15:29:04.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-d59563664f0952532f7fd191",
-      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-      "date": "2026-12-17T15:07:48.000Z",
-      "category": "论文",
-      "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primi",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.28879",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Zidong Wang",
-        "Bolun Wang",
-        "Zile Wang",
-        "Runjia Qian",
-        "Guanjie Chen",
-        "Fan Xie",
-        "Xiaoyang Tang",
-        "Yaokun Li",
-        "Yuhan Zhou",
-        "Xingyu Lai",
-        "Zeyu Lu",
-        "Xiangyuan Xue",
-        "Fan Wu",
-        "Yunyi Li",
-        "Zexiang Liu",
-        "Fei Kang",
-        "Mengyin An",
-        "Yaohui Wang",
-        "Wanli Ouyang",
-        "Yang Liu"
-      ],
-      "topics": [
-        "VLA 与动作模型",
-        "操作与灵巧手",
-        "强化学习"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-20T05:16:54.325Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-17T15:07:48.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-2d729a948d506244c7992517",
-      "title": "Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions",
-      "date": "2026-12-17T14:59:03.000Z",
-      "category": "论文",
-      "summary": "Regulating the pose of a robot, i.e. its position and orientation, is one of the most common tasks in robotics. However, the error between two orientations is a frequent source of confusion and of implementation errors, since rotations do not form a vector space. Moreover, several orientation errors, based on Euler angles, rotation matrices or quaternions, are often used interchangeably, and position and orientation errors are typically stacked into a single vector, while dual quaternions lead to a coupled error. This work presents a tutorial for roboticists that derives the pose error from a single geometric principle: the error coincides in value with the velocity that, held constant for a unit of time, brings the robot from the current configuration to the desired one. This principle is applied to planar rotations with unit complex numbers, to spatial rotations with unit quaternions, and to rigid-body poses with unit dual quaternions, where the resulting motion is the screw motion o",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.28861",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Andrea Pupa",
-        "Dario Onfiani",
-        "Cristian Secchi"
-      ],
-      "topics": [
-        "仿真与迁移"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-20T05:16:54.325Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-17T14:59:03.000Z",
-      "kind": "paper"
     }
   ],
   "updateInfo": {
     "jobsAttemptAt": "2026-12-21T05:53:41.676Z",
-    "newsAttemptAt": "2026-12-22T06:51:02.045Z",
+    "newsAttemptAt": "2026-12-23T06:14:55.443Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
     "searchRequests": 6
   },
@@ -10101,9 +10078,9 @@
     "enabled": true,
     "intervalHours": 72,
     "nextRunAt": "2026-12-24T05:53:41.676Z",
-    "lastRunAt": "2026-12-22T06:51:02.045Z",
-    "lastFinishedAt": "2026-12-22T06:51:02.045Z",
-    "budgetDay": "2026-12-22",
+    "lastRunAt": "2026-12-23T06:14:55.443Z",
+    "lastFinishedAt": "2026-12-23T06:14:55.443Z",
+    "budgetDay": "2026-12-23",
     "budgetUsed": 6,
     "budgetLimit": 18,
     "hostRequired": false,
