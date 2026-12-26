@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T06:25:18.492Z",
+  "generatedAt": "2026-12-26T06:12:37.800Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -7216,26 +7216,26 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2026-12-25T06:25:18.492Z",
-      "lastSuccessAt": "2026-12-25T06:25:18.492Z",
-      "count": 4,
-      "message": "本轮读取 4 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
+      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
+      "count": 7,
+      "message": "本轮读取 7 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-25T06:25:18.492Z",
-      "lastSuccessAt": "2026-12-25T06:25:18.492Z",
-      "count": 1,
-      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
+      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
+      "count": 0,
+      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2026-12-25T06:25:18.492Z",
-      "lastSuccessAt": "2026-12-25T06:25:18.492Z",
+      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
+      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7243,17 +7243,17 @@
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2026-12-25T06:25:18.492Z",
-      "lastSuccessAt": "2026-12-25T06:25:18.492Z",
-      "count": 1,
-      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
+      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
+      "count": 0,
+      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2026-12-25T06:25:18.492Z",
-      "lastSuccessAt": "2026-12-25T06:25:18.492Z",
+      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
+      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
       "count": 6,
       "message": "本轮读取 6 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7261,17 +7261,17 @@
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2026-12-25T06:25:18.492Z",
-      "lastSuccessAt": "2026-12-25T06:25:18.492Z",
-      "count": 4,
-      "message": "本轮读取 4 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
+      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
+      "count": 2,
+      "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "arxiv",
       "name": "arXiv 论文",
       "state": "ok",
-      "lastAttemptAt": "2026-12-25T06:25:18.492Z",
-      "lastSuccessAt": "2026-12-25T06:25:18.492Z",
+      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
+      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
       "count": 40,
       "message": "本轮读取 40 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7279,8 +7279,8 @@
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-25T06:25:18.492Z",
-      "lastSuccessAt": "2026-12-25T06:25:18.492Z",
+      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
+      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
       "count": 2,
       "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     }
@@ -7322,7 +7322,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T18:58:11.000Z",
       "kind": "paper"
@@ -7349,7 +7349,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T18:57:01.000Z",
       "kind": "paper"
@@ -7376,7 +7376,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T17:53:41.000Z",
       "kind": "paper"
@@ -7403,7 +7403,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:51:32.000Z",
       "kind": "paper"
@@ -7432,7 +7432,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:47:01.000Z",
       "kind": "paper"
@@ -7475,7 +7475,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:24:52.000Z",
       "kind": "paper"
@@ -7503,7 +7503,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:08:16.000Z",
       "kind": "paper"
@@ -7530,7 +7530,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T15:33:52.000Z",
       "kind": "paper"
@@ -7564,7 +7564,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T15:30:43.000Z",
       "kind": "paper"
@@ -7586,7 +7586,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T14:28:30.000Z",
       "kind": "paper"
@@ -7628,7 +7628,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:25:18.000Z",
       "kind": "paper"
@@ -7657,7 +7657,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:13:48.000Z",
       "kind": "paper"
@@ -7682,7 +7682,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:06:26.000Z",
       "kind": "paper"
@@ -7711,7 +7711,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:44:31.000Z",
       "kind": "paper"
@@ -7754,7 +7754,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:18:07.000Z",
       "kind": "paper"
@@ -7783,7 +7783,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:12:40.000Z",
       "kind": "paper"
@@ -7812,7 +7812,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:10:34.000Z",
       "kind": "paper"
@@ -7835,10 +7835,27 @@
       ],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:01:53.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-4825a8cc4506d038f608ee80",
+      "title": "Unitree Explore APP Download - Unitree Robotics",
+      "date": "2026-12-24T11:00:00.000Z",
+      "category": "硬件与落地",
+      "summary": "# Unitree Explore APP Download\n## Explosion-proof Quadruped, Intelligent Safety Guardian\nExplore APP Download\n- Mainland China Version\nExcluding Hong Kong, Macao, and Taiwan regions\n iOS\n Android\n- International Version\niOS\n Android\nMainland China Version\nExcluding Hong Kong, Macao, and Taiwan regions\niOS\nAndroid\nInternational Version\nB2-Ex Tutorial videos\nB2-Ex Manual",
+      "relevance": "",
+      "url": "https://www.unitree.com/app/B2-Ex",
+      "sourceName": "www.unitree.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [],
+      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-06e30ff505086647c49d5f9f",
@@ -7870,7 +7887,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T10:56:48.000Z",
       "kind": "paper"
@@ -7899,7 +7916,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T10:44:41.000Z",
       "kind": "paper"
@@ -7932,7 +7949,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T09:28:19.000Z",
       "kind": "paper"
@@ -7972,7 +7989,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:52:35.000Z",
       "kind": "paper"
@@ -8004,7 +8021,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:50:32.000Z",
       "kind": "paper"
@@ -8029,7 +8046,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:42:41.000Z",
       "kind": "paper"
@@ -8056,7 +8073,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:42:33.000Z",
       "kind": "paper"
@@ -8086,7 +8103,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:39:12.000Z",
       "kind": "paper"
@@ -8109,7 +8126,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:22:09.000Z",
       "kind": "paper"
@@ -8135,7 +8152,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:15:59.000Z",
       "kind": "paper"
@@ -8156,7 +8173,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:07:59.000Z",
       "kind": "paper"
@@ -8186,7 +8203,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:55:10.000Z",
       "kind": "paper"
@@ -8212,7 +8229,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:52:33.000Z",
       "kind": "paper"
@@ -8241,7 +8258,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:50:21.000Z",
       "kind": "paper"
@@ -8266,7 +8283,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:44:35.000Z",
       "kind": "paper"
@@ -8295,7 +8312,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:11:29.000Z",
       "kind": "paper"
@@ -8319,7 +8336,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T06:51:16.000Z",
       "kind": "paper"
@@ -8343,7 +8360,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T06:49:08.000Z",
       "kind": "paper"
@@ -8370,7 +8387,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T05:19:15.000Z",
       "kind": "paper"
@@ -8395,7 +8412,7 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T04:18:49.000Z",
       "kind": "paper"
@@ -8417,7 +8434,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T03:32:17.000Z",
       "kind": "paper"
@@ -8450,10 +8467,31 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T02:23:56.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-bf7630354961b0c803ca8d67",
+      "title": "8月机器人融资关键词:消费级机器人研发商、具身智能公司等陆续完成融资-36氪",
+      "date": "2026-12-23T20:20:45.000Z",
+      "category": "行业动态",
+      "summary": "# 8月机器人融资关键词:消费级机器人研发商、具身智能公司等陆续完成融资\n根据IT桔子数据,自2023年8月份以来,国内机器人产业链共发生了264起投资事件。在投资趋势变化来看,近一年来(即2023年8月到2024年8月,下同)机器人产业链投资事件数量分布较为平均,除去2024年2月(13起)和2024年8月(11起),其余每个月的投资事件数量均在20起左右。\n在2024年1月,机器人产业链的投资事件数量为28起,为近一年来投资事件数量之最。在这之后,投资事件数量降至13起。进入到2024年3月,机器人产业链的投资趋势略有复苏,此趋势持续到2024年7月。2024年8月,机器人产业链的投资事件数量为11起。 [...] 在融资金额方面,2023年8月以及2024年1月的融资金额均超过了20亿元人民币,分别为21.24亿元以及20.22亿元。在其余月份,单月的融资金额分别在10亿元以上。在2024年8月,机器人产业链的融资金额仅为6.5亿元,近一年来首次跌破10亿元,较去年同期相比下降69.4%。进入2024年以来,机器人产业链融资金额数量出现了两个低谷,分别为2024年4月-5月以及2024年8月,未来的融资金额数量变化要受到各方面多种因素的影响。\n2024年8月,机器人产业链一共发生了11起投资事件,具体情况如下表所示。\n其中,有6起投资事件分布在A轮,占比达到54.5%。其余事件分别分布在B轮(2起)、C轮(2起)、天使轮(1起),可见机器人产业链的投资事件以中前期分布为主。\n在这些投资事件中,通用人形机器人技术研发商千寻智能获得2亿元人民币的天使轮融资为当月单笔融资金额最大的投资事件。\n在被投公司所分布的地区上,本月的投资事件分布范围较广,分别分布在广东、上海、辽宁、河北等地。\n本文接下来对2024年8月的投资事件进行梳理。 [...] \n## 千寻智能获得2亿人民币天使轮融资\n千寻智能是一家国内领先的具身智能公司,具备AI+机器人生产力级全栈技术能力。该公司在具身大模型、机器人以及场景落地方面均展现出领先性。其创始人兼CEO韩峰涛在机器人行业拥有十余年丰富经验,",
+      "relevance": "",
+      "url": "https://www.36kr.com/p/2963580126875653",
+      "sourceName": "www.36kr.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [
+        "# 8月机器人融资关键词:消费级机器人研发商、具身智能公司等陆续完成融资\n根据IT桔子数据,自2023年8月份以来,国内机器人产业链共发生了264起投资事件。在投资趋势变化来看,近一年来(即2023年8月到2024年8月,下同)机器人产业链投资事件数量分布较为平均,除去2024年2月(13起)和2024年8月(11起),其余每个月的投资事件数量均在20起左右。",
+        "在2024年1月,机器人产业链的投资事件数量为28起,为近一年来投资事件数量之最。在这之后,投资事件数量降至13起。进入到2024年3月,机器人产业链的投资趋势略有复苏,此趋势持续到2024年7月。2024年8月,机器人产业链的投资事件数量为11起。",
+        "[...] 在融资金额方面,2023年8月以及2024年1月的融资金额均超过了20亿元人民币,分别为21.24亿元以及20.22亿元。在其余月份,单月的融资金额分别在10亿元以上。在2024年8月,机器人产业链的融资金额仅为6.5亿元,近一年来首次跌破10亿元,较去年同期相比下降69.4%。进入2024年以来,机器人产业链融资金额数量出现了两个低谷,分别为2024年4月-5月以及2024年8月,未来的融资金额数量变化要受到各方面多种因素"
+      ],
+      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-b8f2c8031e01d36bc886d6e9",
@@ -8962,6 +9000,25 @@
       "kind": "paper"
     },
     {
+      "id": "article-24c57df159732e86bab7641e",
+      "title": "Team CatState (MechaDucks) – FRC Team 12364 | AI, Robotics & STEM Education Outreach in Delhi, India - cuDNN - NVIDIA Developer Forums",
+      "date": "2026-12-23T11:31:22.000Z",
+      "category": "硬件与落地",
+      "summary": "itemprop=\"position\" content=\"4\" /> </span> </div> <div class=\"topic-category\"> <div class='discourse-tags list-tags'> <a href=' class='discourse-tag' rel=\"tag\">machine-learning</a>, <a href=' class='discourse-tag' rel=\"tag\">dli</a>, <a href=' class='discourse-tag' rel=\"tag\">humanoid-robotics</a> </div> </div> </div> <div itemscope=\"itemscope\" itemtype=\" <meta itemprop='headline' content='Team CatState [...] (MechaDucks) – FRC Team 12364 | AI, Robotics & STEM Education Outreach in Delhi, India'> <link itemprop='url' href=' <meta itemprop='datePublished' content='2026-12-23T11:31:22Z'> <meta itemprop='keywords' content='machine-learning, dli, humanoid-robotics'> <meta itemprop='articleSection' content='cuDNN'> <div itemprop='publisher' itemscope itemtype=\" <meta itemprop='name' content='NVIDIA'> <div itemprop='logo' itemscope itemtype=\" <meta",
+      "relevance": "",
+      "url": "https://forums.developer.nvidia.com/t/team-catstate-mechaducks-frc-team-12364-ai-robotics-stem-education-outreach-in-delhi-india/393361",
+      "sourceName": "forums.developer.nvidia.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [
+        "itemprop=\"position\" content=\"4\" /> </span> </div> <div class=\"topic-category\"> <div class='discourse-tags list-tags'> <a href=' class='discourse-tag' rel=\"tag\">machine-learning</a>, <a href=' class='discourse-tag' rel=\"t"
+      ],
+      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
       "id": "paper-dd93458e2c3be5b75ebaf84c",
       "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
       "date": "2026-12-23T10:51:59.000Z",
@@ -9409,7 +9466,7 @@
         "图一:2025年8月-2026年8月我国人工智能领域投融资事件数量及披露金额(数据来源:烯牛数据)\n各细分领域里,具身智能&机器人领域投融资事件数量位于首位,共77起,占比25%;AI医疗位居第二,共43起;人工智能基础技术研发在第三,占比12%。",
         "与7月相比,具身智能&机器人领域投融资事件增加了8起,具身智能&机器人行业迎来繁荣。"
       ],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9629,7 +9686,31 @@
         "`StreamingLeRobotDataset` divides complete episodes between training processes, reads their table rows, and keeps a bounded pool of compressed video bytes in RAM.",
         "LeRobot stores camera observations in compressed video, while state, actions, timestamps, and language live in tables."
       ],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
+      "id": "article-14e912ed19a9282318e9e025",
+      "title": "人形机器人量产分水岭:双巨头跨过万台,百亿独角兽还在追赶-36氪",
+      "date": "2026-12-22T06:47:44.000Z",
+      "category": "行业动态",
+      "summary": "# 人形机器人量产分水岭:双巨头跨过万台,百亿独角兽还在追赶\n## 双巨头的“量”与“价”\n智元机器人是双巨头中“跑得最快”的那个。2026年上半年以约9700台出货量登顶全球第一,市场份额超43%。营收轨迹从2023年的30万元飙升至2025年的10.5亿元,2026年一季度单季已超10亿元。智元定位工业场景,与龙旗科技、均胜电子深度合作,已在消费电子和汽车零部件产线实现集群部署。已启动赴港上市,目标估值400-500亿港元。如果说宇树代表了“硬件派”的极致性价比,智元则代表了“具身智能派”的数据飞轮想象力。\n双巨头的共同点是:都跨过了“万台级”出货门槛,都实现了规模化交付,都以中国供应链为底座。而两者的差异在于——宇树从运动控制向上延伸,智元从AI向下渗透;一个像机器人公司做AI,一个像AI公司做机器人。\n## 百亿级独角兽群:八条路径,各显神通\n在双巨头之下,中国已形成至少八家估值突破百亿元的人形机器人独角兽。它们或许出货量尚不及宇树、智元,但在技术路线、场景选择和资本布局上各具特色。 [...] \n### 银河通用:国家队加持的“融资冠军”\n银河通用成立仅三年,累计融资70亿元,估值超200亿元。2026年3月的融资中,国家人工智能产业投资基金(大基金三期)首次出手具身智能赛道,释放了明确的产业政策信号。出货方面,2026年上半年累计出货超1100台,排名第三。Galbot G1已在宁德时代产线实现7×24小时作业,进入上汽、北汽、博世、现代等制造企业。银河通用的路径是“融资—验证—再融资—扩产”的经典工业打法。\n### 智平方:“大脑先行”的技术派\n智平方2026年6月完成近50亿元融资,估值突破200亿元,成为粤港澳大湾区首家估值破200亿元的具身智能企业。核心资产是自研的类脑VLA模型NeuroVLA——已对外开源,可将机器人运动抖动降低75%以上。商业化上,与半导体显示巨头惠科签约3年1000台订单,金额近5亿元,被摩根士丹利认定为“全球生产力型机器人最大单一订单”。智平方的差异化在于:先卖“大脑”再卖“身体”,技术壁垒比产能壁垒更难逾越。 [...] ",
+      "relevance": "",
+      "url": "https://m.36kr.com/p/3985460706334600",
+      "sourceName": "m.36kr.com",
+      "authors": [],
+      "topics": [
+        "VLA 与动作模型",
+        "运动控制"
+      ],
+      "highlights": [
+        "# 人形机器人量产分水岭:双巨头跨过万台,百亿独角兽还在追赶\n## 双巨头的“量”与“价”\n智元机器人是双巨头中“跑得最快”的那个。2026年上半年以约9700台出货量登顶全球第一,市场份额超43%。营收轨迹从2023年的30万元飙升至2025年的10.5亿元,2026年一季度单季已超10亿元。智元定位工业场景,与龙旗科技、均胜电子深度合作,已在消费电子和汽车零部件产线实现集群部署。已启动赴港上市,目标估值400-500亿港元。如果说宇",
+        "双巨头的共同点是:都跨过了“万台级”出货门槛,都实现了规模化交付,都以中国供应链为底座。而两者的差异在于——宇树从运动控制向上延伸,智元从AI向下渗透;一个像机器人公司做AI,一个像AI公司做机器人。",
+        "## 百亿级独角兽群:八条路径,各显神通\n在双巨头之下,中国已形成至少八家估值突破百亿元的人形机器人独角兽。它们或许出货量尚不及宇树、智元,但在技术路线、场景选择和资本布局上各具特色。"
+      ],
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9650,7 +9731,7 @@
         "“上半年站在光里,现在是光着身体站着。”12月份一场圆桌沙龙上,睿恩智能体联合创始人王亚军用这句话概括具身智能这一年的冷热切换。",
         "融资数据也印证了王亚军的感受。据IT桔子数据统计,2026年上半年,国内具身智能融资322笔、总额935亿元,较2025年同期增长约5倍,半年融资额就超过2025年全年。其中,6月具身智能行业融资55起,单月融资额达到峰值,为308.92亿元。"
       ],
-      "collectedAt": "2026-12-23T06:14:55.443Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9673,7 +9754,7 @@
         "> \n> Series: Part 1 — Extensive Language Support in LeRobot Dataset · Part 2 — Prompting Robots with LeRobot (this post) [...] Language can also help along the way.",
         "It can describe the step the robot is working on, keep track of what has happened, or answer a question about the scene."
       ],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9696,7 +9777,7 @@
         "- The automatic annotation pipeline (`lerobot-annotate`) watches each episode with a vision-language model and fills those columns.",
         "Everything here is open source and shipping in LeRobot."
       ],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9719,7 +9800,7 @@
         "[...] This post aims to serve as a blueprint for building real-world robotic learning systems with current open-source tools.",
         "> Open-source in LeRobot v0.5.1: This project was made possible entirely by LeRobot."
       ],
-      "collectedAt": "2026-12-25T06:25:18.492Z",
+      "collectedAt": "2026-12-26T06:12:37.800Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -10035,120 +10116,11 @@
       "dateVerified": true,
       "updatedAt": "2026-12-21T04:33:39.000Z",
       "kind": "paper"
-    },
-    {
-      "id": "paper-185966623fbb5b29951d6245",
-      "title": "Tell Me What You See: AR-enhanced Quadruped Load-Aware Transportation System",
-      "date": "2026-12-21T03:59:47.000Z",
-      "category": "论文",
-      "summary": "Quadruped robots are promising solutions for payload transportation tasks. However, varying oversized payloads could dynamically change the robot's geometric boundary and challenge existing payload navigation methods that assume a fixed robot footprint. To address this challenge, we propose an AR-enhanced load-aware quadruped transportation system in which a novel load-aware navigation policy is trained through reinforcement learning that uses the estimated geometry to autonomously navigate with payloads of varying shapes and sizes. In addition, we integrate human input into the robot's perception loop using a vision-language model (VLM) that uses the robot as a scale reference to estimate payload geometry for dealing with obstacle-dense scenarios. We conduct technical experiments and a user study to evaluate the effectiveness and performance of the proposed system. The results show that using the robot as a scale reference reduces VLM geometry estimation error by 16% compared with est",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.33957",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Qi Yin",
-        "Yuhai Wang",
-        "Xiaoli Zhang",
-        "Yang Ye",
-        "Yangming Shi"
-      ],
-      "topics": [
-        "强化学习",
-        "仿真与迁移"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T03:59:47.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-632994f7a39b70ea27917f76",
-      "title": "Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation",
-      "date": "2026-12-21T03:24:04.000Z",
-      "category": "论文",
-      "summary": "Imitation learning enables robots to acquire complex manipulation skills from expert demonstrations, but offline-trained policies struggle to generalize beyond their training distribution, where small errors compound into severe distribution shift. Dataset Aggregation (DAgger) mitigates this by collecting human corrections during deployment, yet conventional DAgger operates entirely in the real world with a one-to-one ratio between expert effort and training trajectories makes comprehensive out-of-distribution (OOD) coverage impractical. Digital Twin (DT) techniques can scale data generation, but when applied to DAgger data without modification, they ignore the spatial and temporal failure patterns that DAgger rollouts reveal, leaving policies vulnerable precisely where and when they fail most. We propose Twin-DAgger, which treats each real-world intervention as simultaneously a spatial probe identifying failure-prone workspace regions and a temporal prior marking critical deviation mo",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.33920",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Jiahang Li",
-        "Zhirui Zhang",
-        "Kairan Ding",
-        "Fan Fei",
-        "Yunkai Tang",
-        "Jiaming Liu",
-        "Xiao He",
-        "Ziyu Chen",
-        "Gaohao Zhou",
-        "Jieji Ren",
-        "Yandong Guo",
-        "Shanghang Zhang",
-        "Boxin Shi"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "模仿学习",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T03:24:04.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-a010634ed912317924863b88",
-      "title": "ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning",
-      "date": "2026-12-21T02:55:06.000Z",
-      "category": "论文",
-      "summary": "The construction industry is facing a severe labor shortage, and robotic automation systems are increasingly being deployed to support construction tasks. However, most existing robotic navigation systems in construction environments rely on manually designed modular pipelines, where each component is developed independently. Errors introduced by earlier modules are difficult to compensate for in subsequent modules, which ultimately degrades overall navigation performance. In this paper, we propose a perception-to-command end-to-end navigation framework for quadruped robots on complex construction sites that directly maps camera observations to a navigation policy. The framework is trained using a two-stage reinforcement learning approach. In the first stage, a low-level locomotion controller is trained to achieve robust traversal over rough construction terrains. In the second stage, a high-level controller is trained using only visual inputs to output velocity commands that guide the",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.33888",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Qi Yin",
-        "Meida Chen",
-        "Yangming Shi"
-      ],
-      "topics": [
-        "强化学习",
-        "运动控制"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T02:55:06.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-46cc2560065699d034ee7f50",
-      "title": "EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement",
-      "date": "2026-12-21T02:45:52.000Z",
-      "category": "论文",
-      "summary": "Demonstrations in the RoboCasa365 kitchen benchmark show how people perform tasks but often leave the criteria for judging each step implicit. We introduce EmbodiMind, a framework for embodied dense learning built on Bidirectional Self-Improvement (BSI). Robots learn these criteria from video, use them to improve their actions, and refine them through practice. We use a vision-language model to analyze kitchen demonstrations and construct a Dense Signal that links each decision to physical constraints, task progress, and outcomes. The signal pinpoints where a change in perception, planning, or control would improve execution. In turn, the agent's interactions in simulation expose new criteria for judging progress. These criteria guide the agent's next actions and reveal new lessons in previously observed work. EmbodiMind achieves 97.16% success across 2,500 episodes on the 50 tasks of RoboCasa365, including 96.00% on the 16 held-out composite tasks.",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.33875",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Zhangye Lin",
-        "Hao Xu",
-        "Pengcheng Xu"
-      ],
-      "topics": [
-        "仿真与迁移",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T02:45:52.000Z",
-      "kind": "paper"
     }
   ],
   "updateInfo": {
     "jobsAttemptAt": "2026-12-24T06:22:49.757Z",
-    "newsAttemptAt": "2026-12-25T06:25:18.492Z",
+    "newsAttemptAt": "2026-12-26T06:12:37.800Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
     "searchRequests": 6
   },
@@ -10156,9 +10128,9 @@
     "enabled": true,
     "intervalHours": 72,
     "nextRunAt": "2026-12-27T06:22:49.757Z",
-    "lastRunAt": "2026-12-25T06:25:18.492Z",
-    "lastFinishedAt": "2026-12-25T06:25:18.492Z",
-    "budgetDay": "2026-12-25",
+    "lastRunAt": "2026-12-26T06:12:37.800Z",
+    "lastFinishedAt": "2026-12-26T06:12:37.800Z",
+    "budgetDay": "2026-12-26",
     "budgetUsed": 6,
     "budgetLimit": 18,
     "hostRequired": false,
