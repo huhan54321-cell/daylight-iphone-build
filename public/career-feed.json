@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T06:12:37.800Z",
+  "generatedAt": "2026-12-27T05:59:24.905Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -7216,26 +7216,26 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
-      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
-      "count": 7,
-      "message": "本轮读取 7 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
+      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
+      "count": 4,
+      "message": "本轮读取 4 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
-      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
-      "count": 0,
-      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
+      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
+      "count": 1,
+      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
-      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
+      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
+      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7243,26 +7243,26 @@
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
-      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
-      "count": 0,
-      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
+      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
+      "count": 1,
+      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
-      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
-      "count": 6,
-      "message": "本轮读取 6 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
+      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
+      "count": 5,
+      "message": "本轮读取 5 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
-      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
+      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
+      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
       "count": 2,
       "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7270,8 +7270,8 @@
       "id": "arxiv",
       "name": "arXiv 论文",
       "state": "ok",
-      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
-      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
+      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
+      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
       "count": 40,
       "message": "本轮读取 40 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7279,13 +7279,38 @@
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-26T06:12:37.800Z",
-      "lastSuccessAt": "2026-12-26T06:12:37.800Z",
+      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
+      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
       "count": 2,
       "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     }
   ],
   "articles": [
+    {
+      "id": "article-cf4d37e236729340eb990c75",
+      "title": "Paper page - MoRA-World: A World Robots Can Practice In",
+      "date": "2026-12-25T04:00:00.000Z",
+      "category": "仿真与评测",
+      "summary": "# MoRA-World: A World Robots Can Practice In\n## Abstract\nRobot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. [...] OMP pairs each trajectory verified in simulation with observations rendered by MoRA-World. Across three tabletop and two mobile tasks, mean real-robot success rose from 18% for the baseline policies to 66% for policies trained or fine-tuned with OMP data. We hope this hybrid approach paves the way for robot learning at scale, turning limited real-world experience into a rich diversity of simulated interactions for policy learning and eva",
+      "relevance": "",
+      "url": "https://huggingface.co/papers/2612.40964",
+      "sourceName": "huggingface.co",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手",
+        "仿真与迁移",
+        "数据与评测"
+      ],
+      "highlights": [
+        "# MoRA-World: A World Robots Can Practice In\n## Abstract\nRobot learning depends on environments in which to collect data, train policies, and evaluate their performance.",
+        "On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel.",
+        "Across three tabletop and two mobile tasks, mean real-robot success rose from 18% for the baseline policies to 66% for policies trained or fine-tuned with OMP data."
+      ],
+      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
     {
       "id": "paper-0a4014963d4e66f8762afef9",
       "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
@@ -7322,7 +7347,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T18:58:11.000Z",
       "kind": "paper"
@@ -7349,7 +7374,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T18:57:01.000Z",
       "kind": "paper"
@@ -7376,7 +7401,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T17:53:41.000Z",
       "kind": "paper"
@@ -7403,7 +7428,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:51:32.000Z",
       "kind": "paper"
@@ -7432,10 +7457,29 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:47:01.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-9c58277cbaddcc0c000be5c0",
+      "title": "OROS on Jetson — what happens when you interrupt a speaking robot? - Jetson Projects - NVIDIA Developer Forums",
+      "date": "2026-12-24T16:39:27.000Z",
+      "category": "硬件与落地",
+      "summary": "<meta itemprop='url' content=' </span> <link itemprop=\"mainEntityOfPage\" href=\" <span class=\"crawler-post-infos\"> <time datetime='2026-12-24T16:39:27Z' class='post-time'> December 24, 2026, 4:39pm </time> <meta itemprop='dateModified' content='2026-12-24T16:39:27Z'> <span itemprop=\"position\">1</span> </span> </div> <div class='post' itemprop=\"text\"> <p>We’re building OROS, a humanoid robot prototype, at OVERSEE SYSTEMS in [...] Jerusalem. The body is still being assembled. We’re testing speech recognition, language inference and voice synthesis locally on Jetson.</p> <p>In one Hebrew voice test, someone called “OROS” while the assistant was speaking. We used the moment the software recognized the name as our starting point. At +9 ms the assistant cut its reply short.",
+      "relevance": "",
+      "url": "https://forums.developer.nvidia.com/t/oros-on-jetson-what-happens-when-you-interrupt-a-speaking-robot/393529",
+      "sourceName": "forums.developer.nvidia.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [
+        "<meta itemprop='url' content=' </span> <link itemprop=\"mainEntityOfPage\" href=\" <span class=\"crawler-post-infos\"> <time datetime='2026-12-24T16:39:27Z' class='post-time'> December 24, 2026, 4:39pm </time> <meta itemprop="
+      ],
+      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-2f80e073e3ed5d30d101399d",
@@ -7475,7 +7519,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:24:52.000Z",
       "kind": "paper"
@@ -7503,7 +7547,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:08:16.000Z",
       "kind": "paper"
@@ -7530,7 +7574,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T15:33:52.000Z",
       "kind": "paper"
@@ -7564,7 +7608,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T15:30:43.000Z",
       "kind": "paper"
@@ -7586,7 +7630,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T14:28:30.000Z",
       "kind": "paper"
@@ -7628,7 +7672,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:25:18.000Z",
       "kind": "paper"
@@ -7657,7 +7701,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:13:48.000Z",
       "kind": "paper"
@@ -7682,7 +7726,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:06:26.000Z",
       "kind": "paper"
@@ -7711,7 +7755,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:44:31.000Z",
       "kind": "paper"
@@ -7754,7 +7798,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:18:07.000Z",
       "kind": "paper"
@@ -7783,7 +7827,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:12:40.000Z",
       "kind": "paper"
@@ -7812,7 +7856,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:10:34.000Z",
       "kind": "paper"
@@ -7835,7 +7879,7 @@
       ],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:01:53.000Z",
       "kind": "paper"
@@ -7852,7 +7896,7 @@
       "authors": [],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -7887,7 +7931,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T10:56:48.000Z",
       "kind": "paper"
@@ -7916,7 +7960,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T10:44:41.000Z",
       "kind": "paper"
@@ -7949,7 +7993,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T09:28:19.000Z",
       "kind": "paper"
@@ -7989,7 +8033,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:52:35.000Z",
       "kind": "paper"
@@ -8021,7 +8065,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:50:32.000Z",
       "kind": "paper"
@@ -8046,7 +8090,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:42:41.000Z",
       "kind": "paper"
@@ -8073,7 +8117,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:42:33.000Z",
       "kind": "paper"
@@ -8103,7 +8147,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:39:12.000Z",
       "kind": "paper"
@@ -8126,7 +8170,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:22:09.000Z",
       "kind": "paper"
@@ -8152,7 +8196,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:15:59.000Z",
       "kind": "paper"
@@ -8173,7 +8217,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:07:59.000Z",
       "kind": "paper"
@@ -8203,7 +8247,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:55:10.000Z",
       "kind": "paper"
@@ -8229,7 +8273,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:52:33.000Z",
       "kind": "paper"
@@ -8258,7 +8302,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:50:21.000Z",
       "kind": "paper"
@@ -8283,7 +8327,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:44:35.000Z",
       "kind": "paper"
@@ -8312,7 +8356,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:11:29.000Z",
       "kind": "paper"
@@ -8336,7 +8380,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T06:51:16.000Z",
       "kind": "paper"
@@ -8360,7 +8404,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T06:49:08.000Z",
       "kind": "paper"
@@ -8387,7 +8431,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T05:19:15.000Z",
       "kind": "paper"
@@ -8412,7 +8456,7 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T04:18:49.000Z",
       "kind": "paper"
@@ -8434,7 +8478,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T03:32:17.000Z",
       "kind": "paper"
@@ -8467,7 +8511,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T02:23:56.000Z",
       "kind": "paper"
@@ -8488,7 +8532,7 @@
         "在2024年1月,机器人产业链的投资事件数量为28起,为近一年来投资事件数量之最。在这之后,投资事件数量降至13起。进入到2024年3月,机器人产业链的投资趋势略有复苏,此趋势持续到2024年7月。2024年8月,机器人产业链的投资事件数量为11起。",
         "[...] 在融资金额方面,2023年8月以及2024年1月的融资金额均超过了20亿元人民币,分别为21.24亿元以及20.22亿元。在其余月份,单月的融资金额分别在10亿元以上。在2024年8月,机器人产业链的融资金额仅为6.5亿元,近一年来首次跌破10亿元,较去年同期相比下降69.4%。进入2024年以来,机器人产业链融资金额数量出现了两个低谷,分别为2024年4月-5月以及2024年8月,未来的融资金额数量变化要受到各方面多种因素"
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9466,7 +9510,7 @@
         "图一:2025年8月-2026年8月我国人工智能领域投融资事件数量及披露金额(数据来源:烯牛数据)\n各细分领域里,具身智能&机器人领域投融资事件数量位于首位,共77起,占比25%;AI医疗位居第二,共43起;人工智能基础技术研发在第三,占比12%。",
         "与7月相比,具身智能&机器人领域投融资事件增加了8起,具身智能&机器人行业迎来繁荣。"
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9686,7 +9730,7 @@
         "`StreamingLeRobotDataset` divides complete episodes between training processes, reads their table rows, and keeps a bounded pool of compressed video bytes in RAM.",
         "LeRobot stores camera observations in compressed video, while state, actions, timestamps, and language live in tables."
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9710,7 +9754,7 @@
         "双巨头的共同点是:都跨过了“万台级”出货门槛,都实现了规模化交付,都以中国供应链为底座。而两者的差异在于——宇树从运动控制向上延伸,智元从AI向下渗透;一个像机器人公司做AI,一个像AI公司做机器人。",
         "## 百亿级独角兽群:八条路径,各显神通\n在双巨头之下,中国已形成至少八家估值突破百亿元的人形机器人独角兽。它们或许出货量尚不及宇树、智元,但在技术路线、场景选择和资本布局上各具特色。"
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9731,7 +9775,7 @@
         "“上半年站在光里,现在是光着身体站着。”12月份一场圆桌沙龙上,睿恩智能体联合创始人王亚军用这句话概括具身智能这一年的冷热切换。",
         "融资数据也印证了王亚军的感受。据IT桔子数据统计,2026年上半年,国内具身智能融资322笔、总额935亿元,较2025年同期增长约5倍,半年融资额就超过2025年全年。其中,6月具身智能行业融资55起,单月融资额达到峰值,为308.92亿元。"
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9754,7 +9798,7 @@
         "> \n> Series: Part 1 — Extensive Language Support in LeRobot Dataset · Part 2 — Prompting Robots with LeRobot (this post) [...] Language can also help along the way.",
         "It can describe the step the robot is working on, keep track of what has happened, or answer a question about the scene."
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9777,7 +9821,7 @@
         "- The automatic annotation pipeline (`lerobot-annotate`) watches each episode with a vision-language model and fills those columns.",
         "Everything here is open source and shipping in LeRobot."
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9800,7 +9844,7 @@
         "[...] This post aims to serve as a blueprint for building real-world robotic learning systems with current open-source tools.",
         "> Open-source in LeRobot v0.5.1: This project was made possible entirely by LeRobot."
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-27T05:59:24.905Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -10041,86 +10085,11 @@
       "dateVerified": true,
       "updatedAt": "2026-12-21T05:38:17.000Z",
       "kind": "paper"
-    },
-    {
-      "id": "paper-6f66490e0880ce093b10dfef",
-      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "date": "2026-12-21T04:40:56.000Z",
-      "category": "论文",
-      "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived from real human activities to help embodied intelligence transfer from the laboratory to the real-world works. In the few-shot track, we fine-tune models on 10 human demonstrations for each of 95 tasks. The zero-shot track provides no demonstrations. In the ICL track, the model observes one human or robot demonstration at test time without updating its parameters. Beyond success rate, EmbodiGrade mea",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.34004",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Heqing Yang",
-        "Yang Yi",
-        "Zitong Bai",
-        "Xuanyu Yin",
-        "Fengjiao Chen",
-        "Zhe Tang",
-        "Qi Lv",
-        "Minzhe Niu",
-        "Ziwen Wang",
-        "Xuezhi Cao",
-        "Linjiang Huang",
-        "Si Liu"
-      ],
-      "topics": [
-        "仿真与迁移",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T04:40:56.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-4b0cb5ff7c8e5b922e34d3f5",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "date": "2026-12-21T04:33:39.000Z",
-      "category": "论文",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decom",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.33998",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Runyang Xia",
-        "Ziyi Zhang",
-        "Zihan Zhang",
-        "Linan Yue",
-        "Huirui Xu",
-        "Can Xie",
-        "Yizhi Wang",
-        "Yichen Xiao",
-        "Weibo Gao",
-        "Qisheng Su",
-        "Dongnan Gui",
-        "Zubin Zheng",
-        "Chenlong Yin",
-        "Shijie Lian",
-        "Bin Yu",
-        "Yao Zhang",
-        "Haishan Liu",
-        "Junli Ren",
-        "Shuo Tao",
-        "Yun Lin"
-      ],
-      "topics": [
-        "VLA 与动作模型",
-        "模仿学习",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T04:33:39.000Z",
-      "kind": "paper"
     }
   ],
   "updateInfo": {
     "jobsAttemptAt": "2026-12-24T06:22:49.757Z",
-    "newsAttemptAt": "2026-12-26T06:12:37.800Z",
+    "newsAttemptAt": "2026-12-27T05:59:24.905Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
     "searchRequests": 6
   },
@@ -10128,9 +10097,9 @@
     "enabled": true,
     "intervalHours": 72,
     "nextRunAt": "2026-12-27T06:22:49.757Z",
-    "lastRunAt": "2026-12-26T06:12:37.800Z",
-    "lastFinishedAt": "2026-12-26T06:12:37.800Z",
-    "budgetDay": "2026-12-26",
+    "lastRunAt": "2026-12-27T05:59:24.905Z",
+    "lastFinishedAt": "2026-12-27T05:59:24.905Z",
+    "budgetDay": "2026-12-27",
     "budgetUsed": 6,
     "budgetLimit": 18,
     "hostRequired": false,
