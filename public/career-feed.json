@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:59:24.905Z",
+  "generatedAt": "2026-12-28T06:55:42.868Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -199,10 +199,10 @@
         "投递",
         "相关职位",
         "芯片性能分析工程师(CPU芯片) - 芯片研发 北京、上海、杭州等 4 个城市 研发 - 硬件 校招 职位 ID:A92293",
+        "电机驱动器硬件实习生 - Seed Model 北京 研发 - 硬件 校招 职位 ID:A239490B",
         "工艺器件工程师(存算与AI) - 芯片研发 北京、上海 研发 - 硬件 校招 职位 ID:A126454",
         "机器人灵巧手硅胶设计实习生 - Seed Model 北京 研发 - 硬件 校招 职位 ID:A62422B",
-        "硬件工程师(存算与AI) - 芯片研发 杭州、北京、上海 研发 - 硬件 校招 职位 ID:A151487",
-        "人因研究实习生(AI产品体验) - AI创新业务 北京 研发 - 硬件 校招 职位 ID:A06326A",
+        "3DIC热设计实习生(存算与AI) - 芯片研发 北京、上海 研发 - 硬件 校招 职位 ID:A183013",
         "Image 1",
         "Image 2",
         "Image 3",
@@ -219,7 +219,7 @@
         "仿真与迁移"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-21T05:53:41.676Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -239,7 +239,7 @@
           "url": "https://jobs.bytedance.com/campus/position/7681293680435185925/detail"
         }
       ],
-      "contentHash": "f2099c33fcd5e476688bf6ec98aed116e57663036ba94b669983e16160b3d73b"
+      "contentHash": "4670becbed87fa619b6359d6a5f2f445bfe84a8da4af52ebaac326e3edf550ad"
     },
     {
       "id": "job_0b2fbb21509e78f5c998de1f",
@@ -407,7 +407,7 @@
         "运动控制"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -830,7 +830,7 @@
       ],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -890,7 +890,7 @@
         "世界模型"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -950,7 +950,7 @@
         "世界模型"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -1088,6 +1088,64 @@
       "contentHash": "ed01f765bfe5dfe7b18538d1e396844ad2f046fdb9c7fbb030216156d04fc851"
     },
     {
+      "id": "job_28009b59fdd4647f11d9cd5e",
+      "sourceID": "nowcoder",
+      "sourceName": "牛客招聘",
+      "company": "华为云计算",
+      "title": "人工智能_华为云计算实习_牛客网",
+      "city": "杭州",
+      "jobType": "实习",
+      "salary": "未注明",
+      "location": "杭州",
+      "url": "https://www.nowcoder.com/jobs/detail/445276",
+      "description": "华为云软件研发部2027届实习生招聘,主要面向中国及海外高校在校大学生。以下是海报中的核心信息整理:1. 部门介绍该部门聚焦大模型后训练、AI推理框架优化、AI算力平台、AI基础设施、AI安全、数据库、具身智能、自动驾驶等关键技术。实习生将深入AI核心技术腹地,与全球顶尖技术团队共同构筑华为云产品的核心竞争力。2. 招聘岗位及意向本次招聘涵盖多个研发类岗位,具体包括: · AI Infra工程师:涉及AI训练系统、AI数据系统、AI算子技术、建模仿真等。 · AI应用工程师:涉及AI系统软件、AI技术应用。 · AI安全与隐私工程师:涉及AI应用安全、AI模型与Infra安全。 · AI模型工程师:涉及Agent技术、AI模型评测、多模态/语言大模型、后训练与强化学习、AI算法、端侧大模型、大模型数据技术、空间智能等。 · 软件开发工程师:涉及通用软件、数据库、操作系统与编译器。 · 数据科学工程师:涉及数据科学工程。 · 算法工程师:涉及软件/存储/媒体/通信/感知/仿真算法。 · 网络安全与隐私保护工程师:涉及网络安全、数据安全与隐私保护、密码技术。 · 其他岗位:云服务开发工程师、ID与UX设计师、人因与用户体验工程师。3. 工作地点招聘城市包括:杭州、西安、深圳。4. 面试流程完整的招聘流程为:注册简历上机考试 综合测评 专业面试 业务主管面试 审批录用 Offer。5. 投递方式 · 操作步骤: 1.登录官网注册并完善简历。 2.选择“校园招聘” “实习生招聘”。 3.选择心仪的岗位及意向。 4.关键步骤:第一意向部门请选择 “ICT BG”,具体部门选择 “云软件研发部”。",
+      "requirements": [
+        "华为云软件研发部2027届实习生招聘,主要面向中国及海外高校在校大学生。以下是海报中的核心信息整理:1. 部门介绍该部门聚焦大模型后训练、AI推理框架优化、AI算力平台、AI基础设施、AI安全、数据库、具身智能、自动驾驶等关键技术。实习生将深入AI核心技术腹地,与全球顶尖技术团队共同构筑华为云产品的核心竞争力。2. 招聘岗位及意向本次招聘涵盖多个研发类岗位,具体包括: · AI Infra工程师:涉及AI训练系统、AI数据系统、AI算子技术、建模仿真等。 · AI应用工程师:涉及AI系统软件、AI技术应用。 · AI安全与隐私工程师:涉及AI应用安全、AI模型与Infra安全。 · AI模型工程师:涉及Agent技术、AI模型评测、多模态/语言大模型、后训练与强化学习、AI算法、端侧大模型、大模型数据技术、空间智能等。 · 软件开发工程师:涉及通用软件、数据库、操作系统与编译器。 · 数据科学工程师:涉及数据科学工程。 · 算法工程师:涉及软件/存储/媒体/通信/感知/仿真算法。 · 网络安全与隐私保护工程师:涉及网络安全、数据安全与隐私保护、密码技术。 · 其他岗位:云服务开发工程师",
+        "牛客安全提示:如发现虚假招聘、广告,或以任何名义索要证件、费用,或诱导异地入职、参与培训等均属违法行为,发现请 立即举报",
+        "举报",
+        "发私信",
+        "完善信息",
+        "华为云计算",
+        "企业服务",
+        "不需要融资",
+        "杭州市",
+        "查看其他 33 个职位",
+        "0 笔试题目 0 面试经验 0 面试短评"
+      ],
+      "tags": [
+        "操作与灵巧手",
+        "强化学习",
+        "仿真与迁移",
+        "数据与评测"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-28T06:55:42.868Z",
+      "status": "unconfirmed",
+      "verification": "full_jd",
+      "refreshedAt": null,
+      "deadline": null,
+      "minDays": null,
+      "minMonths": null,
+      "graduateYears": [
+        2027
+      ],
+      "requiredDegree": null,
+      "relatedURLs": [
+        "https://www.nowcoder.com/jobs/detail/445276?urlSource=sitemap"
+      ],
+      "companyIntro": "",
+      "sourceNote": "来自公开来源的职责和要求摘录;请以原始招聘页确认名额与完整条件。\n正文明确条件:华为云软件研发部2027届实习生招聘",
+      "sourceJobID": "445276",
+      "sourceMembers": [
+        {
+          "sourceID": "nowcoder",
+          "sourceJobID": "445276",
+          "url": "https://www.nowcoder.com/jobs/detail/445276"
+        }
+      ],
+      "contentHash": "82b4bea8bdb981be0b287e639a219f8db1a99b5d0b97353a78e31f71dbc3a633"
+    },
+    {
       "id": "job_2b5249588fbb66136f0c45bc",
       "sourceID": "zhaopin",
       "sourceName": "智联招聘",
@@ -1177,7 +1235,7 @@
         "仿真与迁移"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -1324,7 +1382,7 @@
         "数据与评测"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-21T05:53:41.676Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -1405,7 +1463,7 @@
       ],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -1465,7 +1523,7 @@
       ],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -2281,7 +2339,7 @@
         "世界模型"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -2322,7 +2380,7 @@
         "强化学习"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -2425,7 +2483,7 @@
       ],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -2486,7 +2544,7 @@
         "运动控制"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -2906,7 +2964,7 @@
         "世界模型"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -3006,7 +3064,7 @@
       ],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -3215,7 +3273,7 @@
         "运动控制"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -3412,7 +3470,7 @@
         "仿真与迁移"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -3576,7 +3634,7 @@
         "仿真与迁移"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -3788,7 +3846,7 @@
       ],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -3896,7 +3954,7 @@
       ],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -3929,7 +3987,7 @@
       "salary": "未注明",
       "location": "深圳",
       "url": "https://www.zhaopin.com/jobdetail/CC383625320J40747572409.htm",
-      "description": "为了更好地提升城市即时配送的效率与体验,2017年,美团启动了无人机配送服务的探索,通过科技创新推动履约工具变革,加快建设空地协同的本地即时配送网络。 \n在过去的六年里,美团无人机完成了飞行器、自动化机场及智能调度系统的研发工作,实现了研发设计、生产制造、运营运维全链条布局,达成了城市复杂场景物流无人机高频次、高密度、多天时、多天侯运行。 \n2023年7月,美团无人机在上海发布了自主研发的第四代无人机,跟此前机型相比,新机型升级了环境适应能力,可在“零下20度至50度”的中雨、中雪、6级风、弱光等环境中稳定飞行,能够适应97%以上国内城市的自然环境要求。 \n截至2024年12月,美团无人机已在深圳、北京、上海、广州、南京、迪拜等城市开通53条航线,并累计完成订单超40万单。即时零售配送服务覆盖了办公、社区、景区、市政公园、校园、医疗、图书馆等多种场景。在医疗场景中,美团无人机可围绕医疗血液、检验样本、院前急救物资、特殊药品等医疗物资配送需求建设端到端的全天时急送网络。 \n岗位职责 \n1.参与机器人控制器的软硬件设计及运动控制; \n2.参与机器人遥操作数据采集装置的设计及数据集构建; \n3.参与机器人技能模型构建及任务规划开发。 \n岗位基本需求 \n1.机械工程、计算机、自动化、机器人等相关专业; \n2.了解工业机器人、协作机器人、灵巧手等的常见结构,熟悉机器人运动学、动力学的基本建模及分析方法,了解机器人常用运动控制、插值及路径规划算法,了解阻抗及导纳控制基本原理; \n3.熟悉常用的机器人遥操作系统及数据采集方法,了解模仿学习及强化学习基本概念; \n4.熟悉ROS,了解Gazebo、Mujoco、Isaac等仿真工具的使用; \n5.较强的团队协作能力和沟通能力,工作态度积极 \n具备以下者优先 \n1.具备机器人抓取及操作的开发经验 \n2.参与过机器人相关学科竞赛,发表过SCI、EI论文者优先 \n3.具有计算机、电子、机械、控制等跨学科背景或知识储备 \n岗位亮点 \n1.你将与机器人领域的前沿技术专家,优秀的行业资源一起合作,快速成长和提升,并有机会与国内外前沿机器人团队进行技术交流; \n2.团队氛围好,鼓励技术创新和头脑风暴,有广阔的个人施展空间。\n在过去的六年里,美团无人机完成了飞行器、自动化机场及智能调度系统的研发工作,实现了研发设计、生产制造、运营运维全链条布局,达成了城市复杂场景物流无人机高频次、高密度、多天时、多天侯运行。\n2023年7月,美团无人机在上海发布了自主研发的第四代无人机,跟此前机型相比,新机型升级了环境适应能力,可在“零下20度至50度”的中雨、中雪、6级风、弱光等环境中稳定飞行,能够适应97%以上国内城市的自然环境要求。\n截至2024年12月,美团无人机已在深圳、北京、上海、广州、南京、迪拜等城市开通53条航线,并累计完成订单超40万单。即时零售配送服务覆盖了办公、社区、景区、市政公园、校园、医疗、图书馆等多种场景。在医疗场景中,美团无人机可围绕医疗血液、检验样本、院前急救物资、特殊药品等医疗物资配送需求建设端到端的全天时急送网络。\n岗位职责\n1.参与机器人控制器的软硬件设计及运动控制;\n2.参与机器人遥操作数据采集装置的设计及数据集构建;\n3.参与机器人技能模型构建及任务规划开发。\n岗位基本需求\n1.机械工程、计算机、自动化、机器人等相关专业;\n2.了解工业机器人、协作机器人、灵巧手等的常见结构,熟悉机器人运动学、动力学的基本建模及分析方法,了解机器人常用运动控制、插值及路径规划算法,了解阻抗及导纳控制基本原理;\n3.熟悉常用的机器人遥操作系统及数据采集方法,了解模仿学习及强化学习基本概念;\n4.熟悉ROS,了解Gazebo、Mujoco、Isaac等仿真工具的使用;\n5.较强的团队协作能力和沟通能力,工作态度积极\n具备以下者优先\n1.具备机器人抓取及操作的开发经验\n2.参与过机器人相关学科竞赛,发表过SCI、EI论文者优先\n3.具有计算机、电子、机械、控制等跨学科背景或知识储备\n岗位亮点\n1.你将与机器人领域的前沿技术专家,优秀的行业资源一起合作,快速成长和提升,并有机会与国内外前沿机器人团队进行技术交流;\n2.团队氛围好,鼓励技术创新和头脑风暴,有广阔的个人施展空间。\n登录查看完整内容\n相似职位\n查看更多\n硬件开发工程师(本科)\n面议\n厦门海辰储能科技股份有限公司",
+      "description": "为了更好地提升城市即时配送的效率与体验,2017年,美团启动了无人机配送服务的探索,通过科技创新推动履约工具变革,加快建设空地协同的本地即时配送网络。 \n在过去的六年里,美团无人机完成了飞行器、自动化机场及智能调度系统的研发工作,实现了研发设计、生产制造、运营运维全链条布局,达成了城市复杂场景物流无人机高频次、高密度、多天时、多天侯运行。 \n2023年7月,美团无人机在上海发布了自主研发的第四代无人机,跟此前机型相比,新机型升级了环境适应能力,可在“零下20度至50度”的中雨、中雪、6级风、弱光等环境中稳定飞行,能够适应97%以上国内城市的自然环境要求。 \n截至2024年12月,美团无人机已在深圳、北京、上海、广州、南京、迪拜等城市开通53条航线,并累计完成订单超40万单。即时零售配送服务覆盖了办公、社区、景区、市政公园、校园、医疗、图书馆等多种场景。在医疗场景中,美团无人机可围绕医疗血液、检验样本、院前急救物资、特殊药品等医疗物资配送需求建设端到端的全天时急送网络。 \n岗位职责 \n1.参与机器人控制器的软硬件设计及运动控制; \n2.参与机器人遥操作数据采集装置的设计及数据集构建; \n3.参与机器人技能模型构建及任务规划开发。 \n岗位基本需求 \n1.机械工程、计算机、自动化、机器人等相关专业; \n2.了解工业机器人、协作机器人、灵巧手等的常见结构,熟悉机器人运动学、动力学的基本建模及分析方法,了解机器人常用运动控制、插值及路径规划算法,了解阻抗及导纳控制基本原理; \n3.熟悉常用的机器人遥操作系统及数据采集方法,了解模仿学习及强化学习基本概念; \n4.熟悉ROS,了解Gazebo、Mujoco、Isaac等仿真工具的使用; \n5.较强的团队协作能力和沟通能力,工作态度积极 \n具备以下者优先 \n1.具备机器人抓取及操作的开发经验 \n2.参与过机器人相关学科竞赛,发表过SCI、EI论文者优先 \n3.具有计算机、电子、机械、控制等跨学科背景或知识储备 \n岗位亮点 \n1.你将与机器人领域的前沿技术专家,优秀的行业资源一起合作,快速成长和提升,并有机会与国内外前沿机器人团队进行技术交流; \n2.团队氛围好,鼓励技术创新和头脑风暴,有广阔的个人施展空间。\n在过去的六年里,美团无人机完成了飞行器、自动化机场及智能调度系统的研发工作,实现了研发设计、生产制造、运营运维全链条布局,达成了城市复杂场景物流无人机高频次、高密度、多天时、多天侯运行。\n2023年7月,美团无人机在上海发布了自主研发的第四代无人机,跟此前机型相比,新机型升级了环境适应能力,可在“零下20度至50度”的中雨、中雪、6级风、弱光等环境中稳定飞行,能够适应97%以上国内城市的自然环境要求。\n截至2024年12月,美团无人机已在深圳、北京、上海、广州、南京、迪拜等城市开通53条航线,并累计完成订单超40万单。即时零售配送服务覆盖了办公、社区、景区、市政公园、校园、医疗、图书馆等多种场景。在医疗场景中,美团无人机可围绕医疗血液、检验样本、院前急救物资、特殊药品等医疗物资配送需求建设端到端的全天时急送网络。\n岗位职责\n1.参与机器人控制器的软硬件设计及运动控制;\n2.参与机器人遥操作数据采集装置的设计及数据集构建;\n3.参与机器人技能模型构建及任务规划开发。\n岗位基本需求\n1.机械工程、计算机、自动化、机器人等相关专业;\n2.了解工业机器人、协作机器人、灵巧手等的常见结构,熟悉机器人运动学、动力学的基本建模及分析方法,了解机器人常用运动控制、插值及路径规划算法,了解阻抗及导纳控制基本原理;\n3.熟悉常用的机器人遥操作系统及数据采集方法,了解模仿学习及强化学习基本概念;\n4.熟悉ROS,了解Gazebo、Mujoco、Isaac等仿真工具的使用;\n5.较强的团队协作能力和沟通能力,工作态度积极\n具备以下者优先\n1.具备机器人抓取及操作的开发经验\n2.参与过机器人相关学科竞赛,发表过SCI、EI论文者优先\n3.具有计算机、电子、机械、控制等跨学科背景或知识储备\n岗位亮点\n1.你将与机器人领域的前沿技术专家,优秀的行业资源一起合作,快速成长和提升,并有机会与国内外前沿机器人团队进行技术交流;\n2.团队氛围好,鼓励技术创新和头脑风暴,有广阔的个人施展空间。\n登录查看完整内容\n相似职位\n查看更多\n大功率电源硬件工程师\n3-6万\n安徽邦聘企业管理有限公司",
       "requirements": [],
       "tags": [
         "操作与灵巧手",
@@ -3940,7 +3998,7 @@
         "运动控制"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -3960,7 +4018,7 @@
           "url": "https://www.zhaopin.com/jobdetail/CC383625320J40747572409.htm"
         }
       ],
-      "contentHash": "d9eea48ffdfa0701779589ad1d5d643cd94a2e8deebbe2491a4631a0c9e46dbb"
+      "contentHash": "862bb234ecbfd0755dca6721338e47b973fdb420b0c03a7a1b924059a3e4993d"
     },
     {
       "id": "job_8e9446d47532e370ed671ab1",
@@ -4164,7 +4222,7 @@
         "数据与评测"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -4385,7 +4443,7 @@
         "运动控制"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -4446,7 +4504,7 @@
         "世界模型"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -4492,7 +4550,7 @@
         "操作与灵巧手"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -4601,7 +4659,7 @@
         "仿真与迁移"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -5040,7 +5098,7 @@
       ],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -5122,7 +5180,7 @@
         "运动控制"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -5388,7 +5446,7 @@
         "运动控制"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -5705,13 +5763,13 @@
       "sourceID": "zju",
       "sourceName": "浙大官方招聘",
       "company": "公司待核查",
-      "title": "浙江大学就业服务平台",
+      "title": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?dwxxid=761C0E152EE024AFE055000000000001&zpxxbh=36BAB0426CF06D19E0653A68DD0E9B18",
       "city": "杭州",
       "jobType": "类型未注明",
       "salary": "未注明",
       "location": "杭州",
-      "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=36BAB0426CF06D19E0653A68DD0E9B18",
-      "description": "岗位职责 \n1、前沿研究与产品探索 \n深入工业领域(工厂、物流、机器人等),调研行业痛点、技术趋势及竞品动态(如Omniverse、Isaac Sim等),输出研究报告并提出创新方向。 \n结合公司技术积累(参数化建模、云渲染、生产对接),探索AI驱动的数字孪生、具身智能训练平台等工业场景落地的结合点和可能性。 \n基于业界各类前沿技术栈,动手搭建数字工厂、AI仿真的系统或demo。 \n2、产品设计与落地支持 \n参与从0到1的产品规划,协助完成关键里程碑拆解和量化指标建立。 \n参与产品功能原型设计,协助完成需求文档(PRD)及交互逻辑设计。 \n配合技术团队验证关键模块(如仿真场景搭建、AI效果验证)。 \n3、跨团队协作 \n与算法工程师、工业客户沟通,提炼场景需求并推动解决方案落地。",
+      "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?dwxxid=761C0E152EE024AFE055000000000001&zpxxbh=36BAB0426CF06D19E0653A68DD0E9B18",
+      "description": "岗位职责\n1、前沿研究与产品探索\n深入工业领域(工厂、物流、机器人等),调研行业痛点、技术趋势及竞品动态(如Omniverse、Isaac Sim等),输出研究报告并提出创新方向。\n结合公司技术积累(参数化建模、云渲染、生产对接),探索AI驱动的数字孪生、具身智能训练平台等工业场景落地的结合点和可能性。\n基于业界各类前沿技术栈,动手搭建数字工厂、AI仿真的系统或demo。\n2、产品设计与落地支持\n参与从0到1的产品规划,协助完成关键里程碑拆解和量化指标建立。\n参与产品功能原型设计,协助完成需求文档(PRD)及交互逻辑设计。\n配合技术团队验证关键模块(如仿真场景搭建、AI效果验证)。\n3、跨团队协作\n与算法工程师、工业客户沟通,提炼场景需求并推动解决方案落地。",
       "requirements": [
         "1、基础条件",
         "学历:2026届、2027届、2028届在校生,计算机、自动化、机械工程等相关专业硕士及以上学历。",
@@ -5735,11 +5793,10 @@
         "参与从0到1的创新项目,表现优异者直接定级为正式产品经理。"
       ],
       "tags": [
-        "仿真与迁移",
-        "世界模型"
+        "仿真与迁移"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -5753,10 +5810,10 @@
       ],
       "requiredDegree": "master",
       "relatedURLs": [
-        "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?dwxxid=761C0E152EE024AFE055000000000001&zpxxbh=36BAB0426CF06D19E0653A68DD0E9B18"
+        "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=36BAB0426CF06D19E0653A68DD0E9B18"
       ],
       "companyIntro": "",
-      "sourceNote": "公开搜索摘要,尚未取得完整 JD;不表示目前可投递。\n正文明确条件:面议 浙江省杭州市拱墅区 实习 本科及以上 3人 2025-12-31;学历:2026届、2027届、2028届在校生;计算机、自动化、机械工程等相关专业硕士及以上学历",
+      "sourceNote": "公开搜索摘要,尚未取得完整 JD;不表示目前可投递。\n正文明确条件:面议 浙江省杭州市拱墅区 实习 本科及以上 3人 2025-12-31 收藏 投递简历;学历:2026届、2027届、2028届在校生;计算机、自动化、机械工程等相关专业硕士及以上学历",
       "sourceJobID": "36BAB0426CF06D19E0653A68DD0E9B18",
       "sourceMembers": [
         {
@@ -5765,7 +5822,7 @@
           "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?dwxxid=761C0E152EE024AFE055000000000001&zpxxbh=36BAB0426CF06D19E0653A68DD0E9B18"
         }
       ],
-      "contentHash": "20b94a31de72e9547d472a7fa07e996b6c907c65eee0c127d0684898198d41e4"
+      "contentHash": "5f6ebaf3b7eeb54ebd1d283e9409b5fc34b7867dc245fc0289907bf5e6a881ff"
     },
     {
       "id": "job_c85ad808cf349d03bcb653e9",
@@ -5787,7 +5844,7 @@
         "数据与评测"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -6011,6 +6068,9 @@
       "requirements": [
         "1.本科及以上学历,计算机、人工智能、软件工程、数学、自动化等相关专业优先; 2.具备扎实的数学、算法和编程功底,熟练掌握 Python 或 C/C++; 3.深入理解深度学习原理,熟练使用 PyTorch、TensorFlow、JAX 等至少一种框架; 4.在计算机视觉、自然语言处理、机器人决策规划、控制理论、强化学习等一个或多个领域有深入研究或项目经验; 5.具备跨学科协作意识,能够与工程、硬件团队高效沟通,共同推进目标达成; 6.对具身智能领域充满热情,具备强大的自驱力和抗压能力。 【加分项】 1.论文成果:在国际顶级期刊或会议(如CVPR, ICCV, NeurIPS, ICML, ICLR, ICRA, IROS, CoRL, RSS等)以第一作者发表过高质量论文; 2.竞赛获奖:在ACM-ICPC/NOI、Kaggle、国内外顶尖数学/机器人大赛中取得优异成绩; 3.有过实际机器人硬件平台(如多轴机械臂、足式/人形机器人、轮式底盘)的算法研发或工程化经验,熟悉ROS/ROS2等中间件; 4.开源贡献:在 GitHub 拥有高质量开源项目,或在相关开源社区具有影响力。",
         "牛客安全提示:如发现虚假招聘、广告,或以任何名义索要证件、费用,或诱导异地入职、参与培训等均属违法行为,发现请 立即举报",
+        "举报",
+        "发私信",
+        "完善信息",
         "阿里巴巴集团",
         "查看其他 1 个职位"
       ],
@@ -6020,7 +6080,7 @@
         "强化学习"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -6045,7 +6105,7 @@
           "url": "https://www.nowcoder.com/jobs/detail/439361"
         }
       ],
-      "contentHash": "ff0380e3d828c58ac8780a1ab9fb0956e498799f058c44805ffece75565d85d8"
+      "contentHash": "f3ba648486480349ce79b8b5089f1e6f02be1185e2c2adae9f3526af17be5806"
     },
     {
       "id": "job_d95b6d71803800bc8a4d8fdc",
@@ -6062,7 +6122,7 @@
       "requirements": [],
       "tags": [],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -6282,7 +6342,7 @@
         "VLA 与动作模型"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -6457,7 +6517,7 @@
         "运动控制"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -6683,7 +6743,7 @@
         "数据与评测"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-24T06:22:49.757Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "listing_only",
       "refreshedAt": null,
@@ -7179,7 +7239,7 @@
         "世界模型"
       ],
       "publishedAt": null,
-      "checkedAt": "2026-12-21T05:53:41.676Z",
+      "checkedAt": "2026-12-28T06:55:42.868Z",
       "status": "unconfirmed",
       "verification": "full_jd",
       "refreshedAt": null,
@@ -7207,8 +7267,8 @@
       "id": "public-jobs",
       "name": "企业官网与公开招聘",
       "state": "ok",
-      "lastAttemptAt": "2026-12-24T06:22:49.757Z",
-      "lastSuccessAt": "2026-12-24T06:22:49.757Z",
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
       "count": 44,
       "message": "本轮读取 44 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7216,17 +7276,17 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
-      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
-      "count": 4,
-      "message": "本轮读取 4 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
+      "count": 5,
+      "message": "本轮读取 5 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
-      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
       "count": 1,
       "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7234,8 +7294,8 @@
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
-      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7243,35 +7303,35 @@
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
-      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
-      "count": 1,
-      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
+      "count": 0,
+      "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
-      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
-      "count": 5,
-      "message": "本轮读取 5 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
+      "count": 7,
+      "message": "本轮读取 7 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
-      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
-      "count": 2,
-      "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
+      "count": 3,
+      "message": "本轮读取 3 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "arxiv",
       "name": "arXiv 论文",
       "state": "ok",
-      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
-      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
       "count": 40,
       "message": "本轮读取 40 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7279,13 +7339,81 @@
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2026-12-27T05:59:24.905Z",
-      "lastSuccessAt": "2026-12-27T05:59:24.905Z",
+      "lastAttemptAt": "2026-12-28T06:55:42.868Z",
+      "lastSuccessAt": "2026-12-28T06:55:42.868Z",
       "count": 2,
       "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     }
   ],
   "articles": [
+    {
+      "id": "article-df826bd15e1aa4b0b72946ab",
+      "title": "Robot-data-diff: episode-aware diffs for LeRobot datasets — no setup, no workflow - #5 by John6666 - Show and Tell - Hugging Face Forums",
+      "date": "2026-12-26T22:45:14.000Z",
+      "category": "开源工具",
+      "summary": "no workflow'> <link itemprop='url' href=' <meta itemprop='datePublished' content='2026-10-16T21:28:51Z'> <meta itemprop='keywords' content=''> <div itemprop=\"mainEntity\" itemscope=\"itemscope\" itemtype=\" <meta itemprop='answerCount' content='1'><meta itemprop='datePublished' content='2026-10-16T21:28:51Z'><meta itemprop='name' content='Robot-data-diff: episode-aware diffs for LeRobot datasets — no setup, no workflow'><meta itemprop='upvoteCount' [...] content='1'> <span itemprop='author' itemscope itemtype=\" <meta itemprop='name' content='Japheth24'> <link itemprop='url' rel='nofollow' href=' </span> <meta itemprop='text' content='Retrain a policy and it gets worse — was it the code or the data? robot-data-diff is a CLI that diffs any two revisions of a LeRobot dataset directly: local dirs or HF repo ids (v2.1 + v3.0), no tracking setup, no commit...'> <div id='post\\_5' itemprop=\"suggeste",
+      "relevance": "",
+      "url": "https://discuss.huggingface.co/t/robot-data-diff-episode-aware-diffs-for-lerobot-datasets-no-setup-no-workflow/190685/5",
+      "sourceName": "discuss.huggingface.co",
+      "authors": [],
+      "topics": [
+        "数据与评测"
+      ],
+      "highlights": [
+        "no workflow'> <link itemprop='url' href=' <meta itemprop='datePublished' content='2026-10-16T21:28:51Z'> <meta itemprop='keywords' content=''> <div itemprop=\"mainEntity\" itemscope=\"itemscope\" itemtype=\" <meta itemprop='a",
+        "robot-data-diff is a CLI that diffs any two revisions of a LeRobot dataset directly: local dirs or HF repo ids (v2.1 + v3.0), no tracking setup, no commit...'> <div id='post\\_5' itemprop=\"suggestedAnswer\" [...] <div clas"
+      ],
+      "collectedAt": "2026-12-28T06:55:42.868Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
+      "id": "article-db087535f8cc4724060c4e33",
+      "title": "I checked 114 public LeRobot datasets against their own history — 1 in 16 changed existing data - 🤗Transformers - Hugging Face Forums",
+      "date": "2026-12-26T00:38:42.000Z",
+      "category": "开源工具",
+      "summary": "<style> html { overflow-y: revert !important; } #d-splash { display: none; } </style> <header> <a href=\"/\">Hugging Face Forums</a> </header> <div id=\"main-outlet\" class=\"wrap\" role=\"main\"> <!-- preload-content: --> <div id=\"topic-title\"> <h1> <a href=\"/t/i-checked-114-public-lerobot-datasets-against-their-own-history-1-in-16-changed-existing-data/194589\">I checked 114 public LeRobot datasets against their own history — 1 in 16 [...] that doesn’t exist. So I checked.</p> <p>Method: random sample of public LeRobot datasets on Hugging Face (seeded shuffle of 45,620 datasets, no cherry-picking — the famous case below wasn’t even in the sample). For each one, I diffed its earliest revision against its latest, episode by episode, metadata only, no videos downloaded. [...] <th style=\"text-align:right\">Added</th> <th style=\"text-align:right\">Removed</th> <th style=\"text-align:right\">Changed</th>",
+      "relevance": "",
+      "url": "https://discuss.huggingface.co/t/i-checked-114-public-lerobot-datasets-against-their-own-history-1-in-16-changed-existing-data/194589",
+      "sourceName": "discuss.huggingface.co",
+      "authors": [],
+      "topics": [
+        "数据与评测"
+      ],
+      "highlights": [
+        "<style> html { overflow-y: revert !important; } #d-splash { display: none; } </style> <header> <a href=\"/\">Hugging Face Forums</a> </header> <div id=\"main-outlet\" class=\"wrap\" role=\"main\"> <!-- preload-content: --> <div ",
+        "So I checked.</p> <p>Method: random sample of public LeRobot datasets on Hugging Face (seeded shuffle of 45,620 datasets, no cherry-picking — the famous case below wasn’t even in the sample).",
+        "[...] <th style=\"text-align:right\">Added</th> <th style=\"text-align:right\">Removed</th> <th style=\"text-align:right\">Changed</th> </tr> </thead> <tbody> <tr> <td>ethanCSL/openarm\\_pringles\\_lerobot\\_real\\_to\\_sim\\_10\\_3c"
+      ],
+      "collectedAt": "2026-12-28T06:55:42.868Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
+      "id": "article-46d98f1b704f4522eba2d1e4",
+      "title": "Heads up if you train on older LeRobot datasets without ImageNet stats - 🤗Datasets - Hugging Face Forums",
+      "date": "2026-12-25T04:19:57.000Z",
+      "category": "开源工具",
+      "summary": "meta/stats.json. The LeRobot team fixed it in 0.6.0 (<span class=\"hashtag-raw\">#3697</span>), so new datasets are fine, but a lot of older ones still sitting on the Hub have the bad stats file.</p> <p>Out of 500 public datasets I pulled, 170 random ones had readable stats and 84 of those had the broken camera std (49%, 95% CI 42-57%).</p> <p>Default training isn’t affected because lerobot-train uses ImageNet stats for cameras. [...] — a trap that only bites on one training flag is exactly the kind that spreads quietly. I ran an independent recount from the Hub’s own listings, and it lands somewhere different from yours, in a way that might itself be useful.</p> <p>The read: I took the Hub’s LeRobot-format listing in order (the first 400 datasets), and fetched meta/stats.json for each. 167 carried a readable stats file, and 152 of those hold camera features. [...] LeRobot started writing ",
+      "relevance": "",
+      "url": "https://discuss.huggingface.co/t/heads-up-if-you-train-on-older-lerobot-datasets-without-imagenet-stats/194538",
+      "sourceName": "discuss.huggingface.co",
+      "authors": [],
+      "topics": [
+        "数据与评测"
+      ],
+      "highlights": [
+        "The LeRobot team fixed it in 0.6.0 (<span class=\"hashtag-raw\">#3697</span>), so new datasets are fine, but a lot of older ones still sitting on the Hub have the bad stats file.</p> <p>Out of 500 public datasets I pulled,",
+        "I ran an independent recount from the Hub’s own listings, and it lands somewhere different from yours, in a way that might itself be useful.</p> <p>The read: I took the Hub’s LeRobot-format listing in order (the first 40",
+        "[...] LeRobot started writing q10/q90 quantiles into stats.json in 0.4.0, the exact release that introduced the overflow bug:</p> <ul> <li>Your first 400: only 7 of 154 datasets with camera stats have quantiles, and 5 of"
+      ],
+      "collectedAt": "2026-12-28T06:55:42.868Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
     {
       "id": "article-cf4d37e236729340eb990c75",
       "title": "Paper page - MoRA-World: A World Robots Can Practice In",
@@ -7347,7 +7475,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T18:58:11.000Z",
       "kind": "paper"
@@ -7374,7 +7502,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T18:57:01.000Z",
       "kind": "paper"
@@ -7401,7 +7529,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T17:53:41.000Z",
       "kind": "paper"
@@ -7428,7 +7556,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:51:32.000Z",
       "kind": "paper"
@@ -7457,7 +7585,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:47:01.000Z",
       "kind": "paper"
@@ -7476,7 +7604,7 @@
       "highlights": [
         "<meta itemprop='url' content=' </span> <link itemprop=\"mainEntityOfPage\" href=\" <span class=\"crawler-post-infos\"> <time datetime='2026-12-24T16:39:27Z' class='post-time'> December 24, 2026, 4:39pm </time> <meta itemprop="
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -7519,7 +7647,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:24:52.000Z",
       "kind": "paper"
@@ -7547,7 +7675,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T16:08:16.000Z",
       "kind": "paper"
@@ -7574,7 +7702,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T15:33:52.000Z",
       "kind": "paper"
@@ -7608,7 +7736,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T15:30:43.000Z",
       "kind": "paper"
@@ -7630,7 +7758,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T14:28:30.000Z",
       "kind": "paper"
@@ -7672,7 +7800,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:25:18.000Z",
       "kind": "paper"
@@ -7701,7 +7829,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:13:48.000Z",
       "kind": "paper"
@@ -7726,7 +7854,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T13:06:26.000Z",
       "kind": "paper"
@@ -7755,7 +7883,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:44:31.000Z",
       "kind": "paper"
@@ -7798,7 +7926,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:18:07.000Z",
       "kind": "paper"
@@ -7827,7 +7955,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:12:40.000Z",
       "kind": "paper"
@@ -7856,7 +7984,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:10:34.000Z",
       "kind": "paper"
@@ -7879,7 +8007,7 @@
       ],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T11:01:53.000Z",
       "kind": "paper"
@@ -7896,7 +8024,7 @@
       "authors": [],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -7931,7 +8059,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T10:56:48.000Z",
       "kind": "paper"
@@ -7960,7 +8088,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T10:44:41.000Z",
       "kind": "paper"
@@ -7993,7 +8121,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T09:28:19.000Z",
       "kind": "paper"
@@ -8033,7 +8161,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:52:35.000Z",
       "kind": "paper"
@@ -8065,7 +8193,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:50:32.000Z",
       "kind": "paper"
@@ -8090,7 +8218,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:42:41.000Z",
       "kind": "paper"
@@ -8117,7 +8245,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:42:33.000Z",
       "kind": "paper"
@@ -8147,7 +8275,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:39:12.000Z",
       "kind": "paper"
@@ -8170,7 +8298,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:22:09.000Z",
       "kind": "paper"
@@ -8196,7 +8324,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:15:59.000Z",
       "kind": "paper"
@@ -8217,7 +8345,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T08:07:59.000Z",
       "kind": "paper"
@@ -8247,7 +8375,7 @@
         "强化学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:55:10.000Z",
       "kind": "paper"
@@ -8273,7 +8401,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:52:33.000Z",
       "kind": "paper"
@@ -8302,7 +8430,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:50:21.000Z",
       "kind": "paper"
@@ -8327,7 +8455,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:44:35.000Z",
       "kind": "paper"
@@ -8356,7 +8484,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T07:11:29.000Z",
       "kind": "paper"
@@ -8380,7 +8508,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T06:51:16.000Z",
       "kind": "paper"
@@ -8404,10 +8532,33 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T06:49:08.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-228f452a02f8ef78f93997be",
+      "title": "腾讯、阿里同时下注,小鹏机器人凭什么值 430 亿元-36氪",
+      "date": "2026-12-24T06:00:00.000Z",
+      "category": "行业动态",
+      "summary": "# 腾讯、阿里同时下注,小鹏机器人凭什么值 430 亿元-36氪\n搜索\n项目推荐\n我要入驻\n城市合作\n商业策划\nImage 2: 36氪\n# 腾讯、阿里同时下注,小鹏机器人凭什么值 430 亿元\n极客公园_·_ 2026年08月25日 21:30\n物理 AI 的新战场。\n8 月 24 日,小鹏集团同时抛出两个重磅消息。\n一个来自机器人业务。小鹏旗下人形机器人业务完成首轮股权融资。本轮融资金额超过 9 亿美元,投后估值超过 63 亿美元,约合 430 亿元。这轮融资由 IDG 资本领投,高榕创投参投,腾讯、阿里巴巴作为战略投资者加入。这也刷新中国具身智能行业单轮私募股权融资纪录。\n另一个来自汽车业务。小鹏发布二季度「成绩单」。2026 年第二季度,小鹏交付 10.33 万辆汽车,实现收入 197.4 亿元,综合毛利率达到 20.7%。交付量和收入环比分别增长 64.8% 和 51.5%,经营状态较第一季度明显回升。\n把这两件事放在一起看,小鹏释放出的信号很明确:汽车仍是基本盘,「物理 AI」的价值正逐步凸显。\n## 01\n## 430 亿的第二曲线\n在小鹏规划的未来版图中,有三大增长曲线,AI 汽车、机器人和全球化。 [...] 小鹏押注机器人,时间比外界想象的更早。早在 2020 年,小鹏就正式切入足式机器人赛道。在 2025 年小鹏科技日上,人形机器人 IRON 走起了「猫步」,因步态过于自然流畅引发业内外广泛关注。\n这轮融资完成后,小鹏集团仍控股机器人业务,相关业务也继续并入集团报表。\n更值得多看一眼的,是出资方名单。小鹏机器人同时获得腾讯、阿里巴巴战略投资。在中国互联网史上,腾讯和阿里出现在一家公司的同一轮融资中,屈指可数。这两家巨头在云计算、AI 大模型、自动驾驶、本地生活等领域,几乎都存在竞争。\n但在小鹏机器人这里,它们选择了站到同一边。至少在具身智能这个方向上,两家巨头看到了相似的机会。\n此前,腾讯和阿里都曾投资宇树科技;这一次,它们又共同押注小鹏机器人。据悉,本轮融资中,阿里和腾讯各投资 1 亿美元,IDG 资本、高榕创投分别投入 3 亿美元和 1 亿美元",
+      "relevance": "",
+      "url": "https://m.36kr.com/p/3954906522434949",
+      "sourceName": "m.36kr.com",
+      "authors": [],
+      "topics": [
+        "仿真与迁移"
+      ],
+      "highlights": [
+        "# 腾讯、阿里同时下注,小鹏机器人凭什么值 430 亿元-36氪\n搜索\n项目推荐\n我要入驻\n城市合作\n商业策划\nImage 2: 36氪\n# 腾讯、阿里同时下注,小鹏机器人凭什么值 430 亿元\n极客公园_·_ 2026年08月25日 21:30\n物理 AI 的新战场。",
+        "一个来自机器人业务。小鹏旗下人形机器人业务完成首轮股权融资。本轮融资金额超过 9 亿美元,投后估值超过 63 亿美元,约合 430 亿元。这轮融资由 IDG 资本领投,高榕创投参投,腾讯、阿里巴巴作为战略投资者加入。这也刷新中国具身智能行业单轮私募股权融资纪录。",
+        "## 01\n## 430 亿的第二曲线\n在小鹏规划的未来版图中,有三大增长曲线,AI 汽车、机器人和全球化。"
+      ],
+      "collectedAt": "2026-12-28T06:55:42.868Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-17ab96ec039f61e620c7f463",
@@ -8431,7 +8582,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T05:19:15.000Z",
       "kind": "paper"
@@ -8456,7 +8607,7 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T04:18:49.000Z",
       "kind": "paper"
@@ -8478,7 +8629,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T03:32:17.000Z",
       "kind": "paper"
@@ -8511,7 +8662,7 @@
         "世界模型"
       ],
       "highlights": [],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": "2026-12-24T02:23:56.000Z",
       "kind": "paper"
@@ -8532,7 +8683,7 @@
         "在2024年1月,机器人产业链的投资事件数量为28起,为近一年来投资事件数量之最。在这之后,投资事件数量降至13起。进入到2024年3月,机器人产业链的投资趋势略有复苏,此趋势持续到2024年7月。2024年8月,机器人产业链的投资事件数量为11起。",
         "[...] 在融资金额方面,2023年8月以及2024年1月的融资金额均超过了20亿元人民币,分别为21.24亿元以及20.22亿元。在其余月份,单月的融资金额分别在10亿元以上。在2024年8月,机器人产业链的融资金额仅为6.5亿元,近一年来首次跌破10亿元,较去年同期相比下降69.4%。进入2024年以来,机器人产业链融资金额数量出现了两个低谷,分别为2024年4月-5月以及2024年8月,未来的融资金额数量变化要受到各方面多种因素"
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9057,7 +9208,7 @@
       "highlights": [
         "itemprop=\"position\" content=\"4\" /> </span> </div> <div class=\"topic-category\"> <div class='discourse-tags list-tags'> <a href=' class='discourse-tag' rel=\"tag\">machine-learning</a>, <a href=' class='discourse-tag' rel=\"t"
       ],
-      "collectedAt": "2026-12-26T06:12:37.800Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9510,7 +9661,7 @@
         "图一:2025年8月-2026年8月我国人工智能领域投融资事件数量及披露金额(数据来源:烯牛数据)\n各细分领域里,具身智能&机器人领域投融资事件数量位于首位,共77起,占比25%;AI医疗位居第二,共43起;人工智能基础技术研发在第三,占比12%。",
         "与7月相比,具身智能&机器人领域投融资事件增加了8起,具身智能&机器人行业迎来繁荣。"
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9730,7 +9881,7 @@
         "`StreamingLeRobotDataset` divides complete episodes between training processes, reads their table rows, and keeps a bounded pool of compressed video bytes in RAM.",
         "LeRobot stores camera observations in compressed video, while state, actions, timestamps, and language live in tables."
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9754,7 +9905,7 @@
         "双巨头的共同点是:都跨过了“万台级”出货门槛,都实现了规模化交付,都以中国供应链为底座。而两者的差异在于——宇树从运动控制向上延伸,智元从AI向下渗透;一个像机器人公司做AI,一个像AI公司做机器人。",
         "## 百亿级独角兽群:八条路径,各显神通\n在双巨头之下,中国已形成至少八家估值突破百亿元的人形机器人独角兽。它们或许出货量尚不及宇树、智元,但在技术路线、场景选择和资本布局上各具特色。"
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9775,7 +9926,7 @@
         "“上半年站在光里,现在是光着身体站着。”12月份一场圆桌沙龙上,睿恩智能体联合创始人王亚军用这句话概括具身智能这一年的冷热切换。",
         "融资数据也印证了王亚军的感受。据IT桔子数据统计,2026年上半年,国内具身智能融资322笔、总额935亿元,较2025年同期增长约5倍,半年融资额就超过2025年全年。其中,6月具身智能行业融资55起,单月融资额达到峰值,为308.92亿元。"
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9798,7 +9949,7 @@
         "> \n> Series: Part 1 — Extensive Language Support in LeRobot Dataset · Part 2 — Prompting Robots with LeRobot (this post) [...] Language can also help along the way.",
         "It can describe the step the robot is working on, keep track of what has happened, or answer a question about the scene."
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9821,7 +9972,7 @@
         "- The automatic annotation pipeline (`lerobot-annotate`) watches each episode with a vision-language model and fills those columns.",
         "Everything here is open source and shipping in LeRobot."
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9844,7 +9995,7 @@
         "[...] This post aims to serve as a blueprint for building real-world robotic learning systems with current open-source tools.",
         "> Open-source in LeRobot v0.5.1: This project was made possible entirely by LeRobot."
       ],
-      "collectedAt": "2026-12-27T05:59:24.905Z",
+      "collectedAt": "2026-12-28T06:55:42.868Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9978,129 +10129,22 @@
       "dateVerified": true,
       "updatedAt": "2026-12-21T07:11:23.000Z",
       "kind": "paper"
-    },
-    {
-      "id": "paper-797a55650ee8987cccacf30d",
-      "title": "DRIBench: A Benchmark for Distributed Robot Interaction in Manipulation",
-      "date": "2026-12-21T07:06:47.000Z",
-      "category": "论文",
-      "summary": "Many real-world scenarios involve multiple robots operating in a shared workspace. Most manipulation benchmarks focus on single-robot tasks, while multi-robot benchmarks tend to use centralized task allocation or motion planning. When robots control their own actions, each robot uses its own observations to infer what its partner has done and how far the task has progressed, then decide what to do and when to act. Existing benchmarks offer limited support for systematic, reproducible evaluation of this distributed interaction capability. We introduce DRIBench, a simulation benchmark that uses two-robot tasks as a controlled setting for comparing and diagnosing the interaction capabilities of individual policies. We validate scenes with two experts, then replace one expert with the policy under test and retain the same expert controller on the expert robot across comparisons. The benchmark covers 30 independent, sequential, and collaborative tasks under Easy and Hard settings, with metr",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.34176",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Xinheng Zhang",
-        "Pengxin Xu",
-        "Xinyu Guo",
-        "Haoyu Xiong",
-        "Xiaohan Zhang",
-        "Linshan Li",
-        "Liang Xu",
-        "Xingyu Chen"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "仿真与迁移",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T07:06:47.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-4341c7ed19428a457ed46f1f",
-      "title": "HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation",
-      "date": "2026-12-21T06:28:32.000Z",
-      "category": "论文",
-      "summary": "Vision-language-action (VLA) models provide a promising foundation for generalist robotic manipulation, yet their adaptation through online reinforcement learning remains costly in robot interactions and human resets. Existing approaches typically optimize policies at the episode level, although failures of pretrained policies often arise within short, temporally localized segments of otherwise successful behaviors. We hypothesize that exploiting this temporal locality can improve the sample efficiency of online adaptation, while repeatedly practicing these segments can reduce reliance on human resets. To test this hypothesis, we present HATSUNE, a temporally localized residual policy learning framework that concentrates learning on grasp segments identified through the VLA's own action predictions. The key idea is to leverage temporal localization to enable dense geometric feedback and autonomous retries through reverse replay, while preserving pretrained behaviors outside the targete",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.34118",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Kaneyoshi Hiratsuka",
-        "Satoshi Yamamori",
-        "Jun Morimoto"
-      ],
-      "topics": [
-        "VLA 与动作模型",
-        "操作与灵巧手",
-        "强化学习"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T06:28:32.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-ae5b7b4df10234b958ecf06b",
-      "title": "WeaveMem: Scalable Streaming Memory with Interval Dynamics",
-      "date": "2026-12-21T06:11:18.000Z",
-      "category": "论文",
-      "summary": "Memory is essential for long-horizon manipulation, where past observations help vision-language-action (VLA) models distinguish visually similar situations that require different actions. Existing designs face a trade-off between preserving temporal detail and keeping visual history efficient to access. Sparse keyframes can miss intervening events, while dense video histories accumulate redundant frames and become costly to process. We introduce WeaveMem, a streaming visual memory that organizes demonstration and execution histories into blocks, pairing visual anchors with compact tokens for subsequent changes. Given an anchor frame and its interval frames, DynEx produces these tokens and is trained with latent video reconstruction and motion supervision. New observations extend the active block until the next anchor, allowing WeaveMem to reuse cached features and key-value states along stable prefixes. The training-free DynSelect uses current views, instruction, and robot state to sel",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.34096",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Duo Xu",
-        "Ziyu Wei",
-        "Ziqin Wang",
-        "Jie Hu",
-        "Jiahao Xie",
-        "Si Liu"
-      ],
-      "topics": [
-        "VLA 与动作模型",
-        "操作与灵巧手"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T06:11:18.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-170b1b3638167106a9512a8e",
-      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-      "date": "2026-12-21T05:38:17.000Z",
-      "category": "论文",
-      "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction f",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.34071",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Yongwei Chen",
-        "Zexin He",
-        "Zhi Hou",
-        "Xingang Pan"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "仿真与迁移"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-22T06:51:02.045Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-21T05:38:17.000Z",
-      "kind": "paper"
     }
   ],
   "updateInfo": {
-    "jobsAttemptAt": "2026-12-24T06:22:49.757Z",
-    "newsAttemptAt": "2026-12-27T05:59:24.905Z",
+    "jobsAttemptAt": "2026-12-28T06:55:42.868Z",
+    "newsAttemptAt": "2026-12-28T06:55:42.868Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
-    "searchRequests": 6
+    "searchRequests": 18
   },
   "scheduler": {
     "enabled": true,
     "intervalHours": 72,
-    "nextRunAt": "2026-12-27T06:22:49.757Z",
-    "lastRunAt": "2026-12-27T05:59:24.905Z",
-    "lastFinishedAt": "2026-12-27T05:59:24.905Z",
-    "budgetDay": "2026-12-27",
-    "budgetUsed": 6,
+    "nextRunAt": "2026-12-31T06:55:42.868Z",
+    "lastRunAt": "2026-12-28T06:55:42.868Z",
+    "lastFinishedAt": "2026-12-28T06:55:42.868Z",
+    "budgetDay": "2026-12-28",
+    "budgetUsed": 18,
     "budgetLimit": 18,
     "hostRequired": false,
     "running": false
