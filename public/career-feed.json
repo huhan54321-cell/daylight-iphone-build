@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:14:00.880Z",
+  "generatedAt": "2027-01-02T06:45:10.887Z",
   "jobs": [
     {
       "id": "job_0021918f413b9daa887f26ca",
@@ -7278,17 +7278,17 @@
       "id": "news-1f040ed34171b48d002589df",
       "name": "行业动态",
       "state": "ok",
-      "lastAttemptAt": "2027-01-01T07:14:00.880Z",
-      "lastSuccessAt": "2027-01-01T07:14:00.880Z",
-      "count": 8,
-      "message": "本轮读取 8 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2027-01-02T06:45:10.887Z",
+      "lastSuccessAt": "2027-01-02T06:45:10.887Z",
+      "count": 9,
+      "message": "本轮读取 9 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-acc9f299dae9ce0b9732289c",
       "name": "技术进展",
       "state": "ok",
-      "lastAttemptAt": "2027-01-01T07:14:00.880Z",
-      "lastSuccessAt": "2027-01-01T07:14:00.880Z",
+      "lastAttemptAt": "2027-01-02T06:45:10.887Z",
+      "lastSuccessAt": "2027-01-02T06:45:10.887Z",
       "count": 0,
       "message": "本轮读取 0 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7296,26 +7296,26 @@
       "id": "news-703e697a72287deeb06d9b6f",
       "name": "操作与学习",
       "state": "ok",
-      "lastAttemptAt": "2027-01-01T07:14:00.880Z",
-      "lastSuccessAt": "2027-01-01T07:14:00.880Z",
-      "count": 1,
-      "message": "本轮读取 1 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2027-01-02T06:45:10.887Z",
+      "lastSuccessAt": "2027-01-02T06:45:10.887Z",
+      "count": 3,
+      "message": "本轮读取 3 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-7e826a09e32d7c16db38fcb2",
       "name": "仿真与评测",
       "state": "ok",
-      "lastAttemptAt": "2027-01-01T07:14:00.880Z",
-      "lastSuccessAt": "2027-01-01T07:14:00.880Z",
-      "count": 4,
-      "message": "本轮读取 4 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2027-01-02T06:45:10.887Z",
+      "lastSuccessAt": "2027-01-02T06:45:10.887Z",
+      "count": 3,
+      "message": "本轮读取 3 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "news-cf8dd964996b00cf6c4058ee",
       "name": "开源工具",
       "state": "ok",
-      "lastAttemptAt": "2027-01-01T07:14:00.880Z",
-      "lastSuccessAt": "2027-01-01T07:14:00.880Z",
+      "lastAttemptAt": "2027-01-02T06:45:10.887Z",
+      "lastSuccessAt": "2027-01-02T06:45:10.887Z",
       "count": 3,
       "message": "本轮读取 3 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7323,17 +7323,17 @@
       "id": "news-cd695a7dcf624817e7310e61",
       "name": "硬件与落地",
       "state": "ok",
-      "lastAttemptAt": "2027-01-01T07:14:00.880Z",
-      "lastSuccessAt": "2027-01-01T07:14:00.880Z",
-      "count": 2,
-      "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
+      "lastAttemptAt": "2027-01-02T06:45:10.887Z",
+      "lastSuccessAt": "2027-01-02T06:45:10.887Z",
+      "count": 4,
+      "message": "本轮读取 4 条公开记录；原页日期与核查状态分别保留。"
     },
     {
       "id": "arxiv",
       "name": "arXiv 论文",
       "state": "ok",
-      "lastAttemptAt": "2027-01-01T07:14:00.880Z",
-      "lastSuccessAt": "2027-01-01T07:14:00.880Z",
+      "lastAttemptAt": "2027-01-02T06:45:10.887Z",
+      "lastSuccessAt": "2027-01-02T06:45:10.887Z",
       "count": 34,
       "message": "本轮读取 34 条公开记录；原页日期与核查状态分别保留。"
     },
@@ -7341,13 +7341,34 @@
       "id": "huggingface",
       "name": "Hugging Face 开源进展",
       "state": "ok",
-      "lastAttemptAt": "2027-01-01T07:14:00.880Z",
-      "lastSuccessAt": "2027-01-01T07:14:00.880Z",
+      "lastAttemptAt": "2027-01-02T06:45:10.887Z",
+      "lastSuccessAt": "2027-01-02T06:45:10.887Z",
       "count": 2,
       "message": "本轮读取 2 条公开记录；原页日期与核查状态分别保留。"
     }
   ],
   "articles": [
+    {
+      "id": "article-9baa34d7ffe4040f2551dff0",
+      "title": "人形机器人,再融资-36氪",
+      "date": "2026-12-31T22:18:25.000Z",
+      "category": "行业动态",
+      "summary": "# 人形机器人,再融资\n> 近期,自变量机器人、灵生科技、月泉仿生等数家机器人企业完成融资;该产业在未来2-3年还是比较热门的。投资者对于该行业的态度展现出对早期投资和技术创新的重视,而非仅仅追求即时的盈利。\n人形机器人领域又迎来一笔融资。\n近日,人形机器人企业月泉仿生宣布已完成近亿元Pre-A轮融资。本轮融资由洪泰基金领投,长兴基金、中关村启航基金跟投。募集资金将主要用于人形机器人研发投入、公司人才和技术壁垒的持续构建,以及商业化加速交付落地。\n根据财联社创投通数据,2024年前三季度,共10家人形机器人企业11次完成数亿元规模融资,该赛道的资本热度持续高涨。\n那么,投资人如何看待当下的人形机器人投资热潮? [...] \n## 聚焦仿生人形机器人\n目前业内的共识是,人形机器人本体的技术路线尚未统一,还处于群雄逐鹿的时刻,比如宇树科技、智元机器人、银河通用、月泉仿生、星海图等,都是优秀的创业公司,各自的技术切入方向各不相同。\n蓝驰创投合伙人曹巍告诉创投日报记者,目前该领域缺乏统一的技术标准和行业指引,导致软硬件合作复杂化。现在的人形机器人赛道,还没有一个真正的爆款级的产品去引领行业标准,预计未来3至5年内将出现引领行业的爆款产品,推动制定行业标准,从而统一硬件水平。然而,不同应用场景对机器人技术的要求各异,需要具体问题具体分析。\n## 资本追逐的新风口\n近期,人形机器人领域融资和新品发布不断,比如具身智能创业公司“自变量机器人(X Square)”连续完成Pre-A与Pre-A+轮融资,总金额达到亿元级;星海图(苏州)人工智能科技有限公司官宣完成超 2 亿元 Pre-A 轮融资;专注具身智能的北京灵生科技有限公司(简称“灵生科技”)宣布完成千万级天使轮融资。\n新品方面则有:众擎机器人首款全尺寸大人形机器人SE01正式发布、上海开普勒机器人的全尺寸通用人形机器人先行者K2发布等。 [...] 创投日报记者注意到,上述机器人创企除了自主研发人形机器人之外,均专注于具身智能机器人领域,更有企业称致力于通过自创的多模态感知融合、决策和执行一体化系统,打造新一代人形和具身智能机器",
+      "relevance": "",
+      "url": "https://36kr.com/p/3031399771514120",
+      "sourceName": "36kr.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [
+        "# 人形机器人,再融资\n> 近期,自变量机器人、灵生科技、月泉仿生等数家机器人企业完成融资;该产业在未来2-3年还是比较热门的。投资者对于该行业的态度展现出对早期投资和技术创新的重视,而非仅仅追求即时的盈利。",
+        "人形机器人领域又迎来一笔融资。",
+        "近日,人形机器人企业月泉仿生宣布已完成近亿元Pre-A轮融资。本轮融资由洪泰基金领投,长兴基金、中关村启航基金跟投。募集资金将主要用于人形机器人研发投入、公司人才和技术壁垒的持续构建,以及商业化加速交付落地。"
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
     {
       "id": "paper-e3723c6ce79f7d4c5a6c6f25",
       "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
@@ -7376,7 +7397,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T18:58:47.000Z",
       "kind": "paper"
@@ -7403,7 +7424,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T18:32:10.000Z",
       "kind": "paper"
@@ -7434,7 +7455,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T18:22:28.000Z",
       "kind": "paper"
@@ -7460,7 +7481,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T18:18:18.000Z",
       "kind": "paper"
@@ -7487,10 +7508,34 @@
         "模仿学习"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T18:02:38.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-554bafb5e2b2c38314154be9",
+      "title": "AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin",
+      "date": "2026-12-31T17:37:20.000Z",
+      "category": "硬件与落地",
+      "summary": "Nora.webp\nNORA, AGIBOT’s first advanced AI-powered hyper-humanoid robot, makes its stage debut at Chimelong Hengqin Resort.\nFrom the Stage to the Skies over Hengqin\nFollowing its Christmas parade featuring 101 robots at Chimelong Spaceship Park, AGIBOT is now extending its robot-themed entertainment experience from the ground to the skies over Hengqin. [...] “AGIBOT · Mecha Starry Night” will be the resort’s first major themed show of the evening. The 600 drones will change formations to depict AGIBOT’s A3, X2 and G2 robots, as well as one of its dexterous robotic hands. The formations will also include an “AGIBOT × Chimelong” New Year’s display.\n600架無人機在橫琴海上空拼出智元機械人造型及「智元 × 長隆」新年主題畫面.webp [...] AGIBOT is a pioneer in the global general-purpose AI robotics industry, with its core technology focused on embodied AI. AGIBOT's \"Three Intelligences in One\" architecture integrates Locomotion I",
+      "relevance": "",
+      "url": "https://agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde",
+      "sourceName": "agibot.com",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手",
+        "运动控制"
+      ],
+      "highlights": [
+        "Nora.webp\nNORA, AGIBOT’s first advanced AI-powered hyper-humanoid robot, makes its stage debut at Chimelong Hengqin Resort.",
+        "From the Stage to the Skies over Hengqin\nFollowing its Christmas parade featuring 101 robots at Chimelong Spaceship Park, AGIBOT is now extending its robot-themed entertainment experience from the ground to the skies ove",
+        "The 600 drones will change formations to depict AGIBOT’s A3, X2 and G2 robots, as well as one of its dexterous robotic hands."
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-dcf79de02fc95ddfcefec1c1",
@@ -7511,7 +7556,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T16:52:53.000Z",
       "kind": "paper"
@@ -7535,7 +7580,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T15:43:03.000Z",
       "kind": "paper"
@@ -7563,7 +7608,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T15:21:18.000Z",
       "kind": "paper"
@@ -7586,7 +7631,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T15:09:33.000Z",
       "kind": "paper"
@@ -7608,7 +7653,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T15:04:46.000Z",
       "kind": "paper"
@@ -7636,7 +7681,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T15:04:25.000Z",
       "kind": "paper"
@@ -7666,7 +7711,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T15:00:26.000Z",
       "kind": "paper"
@@ -7688,7 +7733,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T14:04:55.000Z",
       "kind": "paper"
@@ -7710,7 +7755,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T13:32:08.000Z",
       "kind": "paper"
@@ -7735,7 +7780,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T13:30:45.000Z",
       "kind": "paper"
@@ -7762,7 +7807,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T11:50:54.000Z",
       "kind": "paper"
@@ -7793,7 +7838,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T11:47:29.000Z",
       "kind": "paper"
@@ -7825,7 +7870,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T11:19:39.000Z",
       "kind": "paper"
@@ -7866,7 +7911,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T11:18:55.000Z",
       "kind": "paper"
@@ -7889,7 +7934,7 @@
         "仿真与迁移"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T10:53:42.000Z",
       "kind": "paper"
@@ -7911,7 +7956,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T10:44:10.000Z",
       "kind": "paper"
@@ -7938,7 +7983,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T09:08:25.000Z",
       "kind": "paper"
@@ -7968,7 +8013,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T08:37:36.000Z",
       "kind": "paper"
@@ -7997,7 +8042,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T08:25:20.000Z",
       "kind": "paper"
@@ -8027,10 +8072,34 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T08:07:37.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-29a48a461eca1fb9010ae51a",
+      "title": "Paper page - Learning Complex Dexterous Manipulation with Deep Reinforcement Learning and Demonstrations",
+      "date": "2026-12-31T08:00:00.000Z",
+      "category": "操作与学习",
+      "summary": "# Learning Complex Dexterous Manipulation with Deep Reinforcement Learning and Demonstrations\n## Abstract\nDexterous multi-fingered hands are extremely versatile and provide a generic way to perform a multitude of tasks in human-centric environments. However, effectively controlling them remains challenging due to their high dimensionality and large number of potential contacts. Deep reinforcement learning (DRL) provides a model-agnostic approach to control complex dynamical systems, but has not been shown to scale to high-dimensional dexterous manipulation. [...] Furthermore, deployment of DRL on physical systems remains challenging due to sample inefficiency. Consequently, the success of DRL in robotics has thus far been limited to simpler manipulators and tasks. In this work, we show that model-free DRL can effectively scale up to complex manipulation tasks with a high-dimensional 24-D",
+      "relevance": "",
+      "url": "https://huggingface.co/papers/1709.10087",
+      "sourceName": "huggingface.co",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手",
+        "强化学习"
+      ],
+      "highlights": [
+        "# Learning Complex Dexterous Manipulation with Deep Reinforcement Learning and Demonstrations\n## Abstract\nDexterous multi-fingered hands are extremely versatile and provide a generic way to perform a multitude of tasks i",
+        "Deep reinforcement learning (DRL) provides a model-agnostic approach to control complex dynamical systems, but has not been shown to scale to high-dimensional dexterous manipulation.",
+        "Consequently, the success of DRL in robotics has thus far been limited to simpler manipulators and tasks."
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-c1cbf575879bf601e94d7c89",
@@ -8056,7 +8125,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T07:58:03.000Z",
       "kind": "paper"
@@ -8082,7 +8151,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T07:42:43.000Z",
       "kind": "paper"
@@ -8112,7 +8181,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T07:38:26.000Z",
       "kind": "paper"
@@ -8139,7 +8208,7 @@
         "运动控制"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T07:26:14.000Z",
       "kind": "paper"
@@ -8173,7 +8242,7 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T07:03:15.000Z",
       "kind": "paper"
@@ -8198,7 +8267,7 @@
       ],
       "topics": [],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T06:47:18.000Z",
       "kind": "paper"
@@ -8219,10 +8288,52 @@
         "操作与灵巧手"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T06:22:52.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-782a1071d056cb251eb5d1f9",
+      "title": "总额近35亿元,两家上春晚的具身智能公司同日官宣新融资-36氪",
+      "date": "2026-12-31T06:04:54.000Z",
+      "category": "行业动态",
+      "summary": "# 总额近35亿元,两家上春晚的具身智能公司同日官宣新融资\n具身智能赛道持续火热,又有两家公司官宣新融资,融资总额近35亿元。\n3月2日,银河通用机器人宣布近日完成25亿元新一轮融资,投资方包括国家人工智能产业投资基金、中国石化、中信投资控股、中银资产、上汽金控、中芯聚源、亦庄国投、鲲鹏基金、无锡创投、福建产投,成都科创投等,多家老股东继续追加投资。\n银河通用方面称,本轮融资后,银河通用累计融资额稳居中国具身智能领域首位,继续巩固其作为人形机器人领域估值最高未上市企业的领先地位。\n界面新闻查询天眼查了解到,在本轮融资之前,银河通用已经完成了种子轮、天使轮、A轮、B轮、B+轮共五轮融资。其中,上一轮融资发生在去年底,银河通用宣布完成一轮超3亿美元融资。彼时据媒体报道,接近银河通用人士透露,银河通用机器人累计融资额约达8亿美元(折合人民币超50亿元),估值达30亿美元(折合人民币超200亿元)。 [...] 银河通用由北京大学研究员、博雅青年学者王鹤创立。王鹤毕业于斯坦福大学,师从国际计算机视觉大师 Leonidas J. Guibas 教授,是全球最早开展端到端具身大模型研究的学者之一。归国后,他创立了中国首个专注于具身智能的学术实验室。银河通用核心团队汇聚了来自北京大学、清华大学、斯坦福、北航等高校的AI与机器人专家。\n在工业制造领域,银河通用已获得宁德时代、德国博世、丰田汽车、北汽集团、上汽集团等企业的合作,累计订单达数千台。\n在银河通用官宣新融资的同日,松延动力宣布完成B轮融资。本轮融资由宁德时代系产业投资平台晨道资本领投,国科投资、京国盛基金、九合创投等知名机构跟投,B轮融资规模累计近10亿元。\n据了解,成立于2023年的松延动力已累计完成了9轮融资,公司创始人为姜哲源。公开资料显示,姜哲源曾以北京市第28名成绩考入清华大学电子工程系,2023年博士在读期间退学创业。同年9月创立松延动力,专注于人形机器人及具身智能技术研发。松延动力的管理团队与技术团队以95后为主,公司制定了“双足+仿生”双线驱动的技术路线。 [...] 值得注意的是,上述两家具身智能公司均参与了",
+      "relevance": "",
+      "url": "https://www.36kr.com/p/3705734996324487",
+      "sourceName": "www.36kr.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [
+        "# 总额近35亿元,两家上春晚的具身智能公司同日官宣新融资\n具身智能赛道持续火热,又有两家公司官宣新融资,融资总额近35亿元。",
+        "3月2日,银河通用机器人宣布近日完成25亿元新一轮融资,投资方包括国家人工智能产业投资基金、中国石化、中信投资控股、中银资产、上汽金控、中芯聚源、亦庄国投、鲲鹏基金、无锡创投、福建产投,成都科创投等,多家老股东继续追加投资。",
+        "银河通用方面称,本轮融资后,银河通用累计融资额稳居中国具身智能领域首位,继续巩固其作为人形机器人领域估值最高未上市企业的领先地位。"
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
+      "id": "article-d267c274531b9796dac3dc89",
+      "title": "机器人融资暴增,但没一分钱投给“普通人”-36氪",
+      "date": "2026-12-31T06:03:16.000Z",
+      "category": "行业动态",
+      "summary": "# 机器人融资暴增,但没一分钱投给“普通人”\n2026年上半年,具身智能企业密集叩响资本市场的大门:\n宇树科技仅用73天科创板过会,有望成为A股首家具身智能整机上市公司;\n云深处科技、乐聚智能等多家厂商密集递交IPO材料;\n智元机器人、银河通用、傅利叶等头部玩家均完成股改,全产业链近40家企业组成IPO预备梯队。\n二级市场打通了退出渠道、给出清晰估值标尺,行业公认,2026 年正式迎来人形机器人资本化关键拐点。\n产业端也是同样火热。在亦庄人形机器人半马上,冠军机器人成绩已超越人类半马纪录;头部机器人品牌实现万台级产线投产;主打情感陪伴的人形机器人开启预售、线下商用场景持续铺开......\n人形机器人走进普通人生活的距离,似乎已经不远。\n但穿透这场资本盛宴,一道难以忽视的结构性裂缝正在显现。\n2026年前五个月,国内具身智能赛道共完成437起融资,融资规模约489亿元,融资体量已追上2025年全年。但这笔钱并非雨露均沾——27家公司“卷”走了所有10亿元及以上的大额融资,其中6家今年已经拿了两次。\n一级市场究竟在投什么?",
+      "relevance": "",
+      "url": "https://www.36kr.com/p/3865699920264065",
+      "sourceName": "www.36kr.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [
+        "# 机器人融资暴增,但没一分钱投给“普通人”\n2026年上半年,具身智能企业密集叩响资本市场的大门:\n宇树科技仅用73天科创板过会,有望成为A股首家具身智能整机上市公司;\n云深处科技、乐聚智能等多家厂商密集递交IPO材料;\n智元机器人、银河通用、傅利叶等头部玩家均完成股改,全产业链近40家企业组成IPO预备梯队。",
+        "二级市场打通了退出渠道、给出清晰估值标尺,行业公认,2026 年正式迎来人形机器人资本化关键拐点。",
+        "产业端也是同样火热。在亦庄人形机器人半马上,冠军机器人成绩已超越人类半马纪录;头部机器人品牌实现万台级产线投产;主打情感陪伴的人形机器人开启预售、线下商用场景持续铺开......"
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-f71dcfa9b84b414366dbd436",
@@ -8248,7 +8359,7 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T05:35:46.000Z",
       "kind": "paper"
@@ -8274,10 +8385,58 @@
         "数据与评测"
       ],
       "highlights": [],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": "2026-12-31T04:20:16.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-91df514572035344b988b94d",
+      "title": "Paper page - Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "date": "2026-12-31T01:23:53.000Z",
+      "category": "操作与学习",
+      "summary": "Papers\n# Unlocking reliable dexterous manipulation from real-world online learning through a soft hand\nUpvote 1\n## Abstract\nA soft robotic hand combines demonstration-guided policy learning and stage-specific reinforcement learning to achieve reliable dexterous grasping and manipulation across varied environments.\ndeepseek-ai/DeepSeek-V4.1-Flash [...] Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. [...] A policy learned from demonstrations guides task execution, while stage-specific rei",
+      "relevance": "",
+      "url": "https://huggingface.co/papers/2612.47051",
+      "sourceName": "huggingface.co",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手",
+        "强化学习"
+      ],
+      "highlights": [
+        "Papers\n# Unlocking reliable dexterous manipulation from real-world online learning through a soft hand\nUpvote 1\n## Abstract\nA soft robotic hand combines demonstration-guided policy learning and stage-specific reinforceme",
+        "deepseek-ai/DeepSeek-V4.1-Flash [...] Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration covera",
+        "Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control."
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
+      "id": "article-eaf5b2ab979f4300033731c1",
+      "title": "具身智能48小时三笔亿元级融资:热钱全绕开了“人形整机”-36氪",
+      "date": "2026-12-30T23:32:15.000Z",
+      "category": "行业动态",
+      "summary": "# 具身智能48小时三笔亿元级融资:热钱全绕开了“人形整机”\n11月23日到24日,短短48小时里,章鱼动力、傲意科技、英汉思动力先后拿到亿元级融资。三家公司成立时间跨度从十个月到十年,切入点截然不同,却有一个刺眼的共同点——它们都不造通用双足人形机器人。2026年底,具身智能的钱正在逃离整机内卷,往更能算清账的核心部件、操作闭环和垂直爆品里扎堆。\n11月下旬这周刚开场,具身智能一级市场连放了三声响炮。\n23日上午,成立刚满十个月的物理AI公司章鱼动力传出完成数亿元新一轮融资,美的等产业资本出现在股东名单里。没过几个小时,上海的傲意科技官宣数亿元D轮,背后站着中国兵器工业集团旗下的中兵顺景,以及湖北百亿人形机器人产业母基金的操盘方长江资本和光谷产投。紧接着24日,深圳的英汉思动力正式宣布完成超亿元人民币B轮融资,出资方是中科院背景的国科投资。\n单看金额,这三笔钱放在2026年动辄数亿的机器人融资表里,都不算最夸张的。但把三份公告摊在同一张桌子上对照着看,能闻出很明显的风向变化。 [...] \n## 01 三笔钱,押中三条“非整机”路线\n章鱼动力今年1月才注册,创始人兼CEO都大龙履历极硬:清华工程博士,地平线第6号创始员工,做过百度IDL创始成员和鉴智机器人CTO。年初刚融完近5000万美元首轮,投资方名单里摆着地平线、高瓴、小米战投和顺为。\n按国内创业圈的惯性,这种顶配班底大概率会直接造人形整机。但都大龙没这么干,而是把灵巧手硬件、具身大模型和操作数据捆在一起做软硬协同设计(Co-Design),专攻灵巧操作生产力系统,核心产品卡着今年年底量产交付的时间表。\n第三笔钱落在了深圳的英汉思动力身上,路线更反常识——拿机器人核心动力与物理AI技术,死磕垂直消费与专业运动场景。\n英汉思动力成立于2018年,创始人朱瀚琦博士深耕电机、传动与运动控制,早期凭轻型外骨骼拿过《时代周刊》年度百大发明奖,身后早早站着李泽湘的XBOTPARK基金、高秉强以及红杉中国。今年1月公司刚连拿过亿元A轮系列融资,不到一年又迎来国科投资的超亿元B轮。 [...] 手里攥着自研的“动、感、控”底层技",
+      "relevance": "",
+      "url": "https://www.36kr.com/p/4083520759600768",
+      "sourceName": "www.36kr.com",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手",
+        "运动控制"
+      ],
+      "highlights": [
+        "# 具身智能48小时三笔亿元级融资:热钱全绕开了“人形整机”\n11月23日到24日,短短48小时里,章鱼动力、傲意科技、英汉思动力先后拿到亿元级融资。三家公司成立时间跨度从十个月到十年,切入点截然不同,却有一个刺眼的共同点——它们都不造通用双足人形机器人。2026年底,具身智能的钱正在逃离整机内卷,往更能算清账的核心部件、操作闭环和垂直爆品里扎堆。",
+        "11月下旬这周刚开场,具身智能一级市场连放了三声响炮。",
+        "23日上午,成立刚满十个月的物理AI公司章鱼动力传出完成数亿元新一轮融资,美的等产业资本出现在股东名单里。没过几个小时,上海的傲意科技官宣数亿元D轮,背后站着中国兵器工业集团旗下的中兵顺景,以及湖北百亿人形机器人产业母基金的操盘方长江资本和光谷产投。紧接着24日,深圳的英汉思动力正式宣布完成超亿元人民币B轮融资,出资方是中科院背景的国科投资。"
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-4cea949c58b4160de12a4637",
@@ -8364,6 +8523,29 @@
       "dateVerified": true,
       "updatedAt": "2026-12-30T18:51:43.000Z",
       "kind": "paper"
+    },
+    {
+      "id": "article-88acc31aaf3b38acf7daa724",
+      "title": "Cross-engine 500 Hz 5-finger grasp benchmark: Isaac Sim 6.2.0 GPU PhysX (TGS) vs. MuJoCo 3.12.0 — open traces & offline verifier - Isaac Sim - NVIDIA Developer Forums",
+      "date": "2026-12-30T17:09:40.000Z",
+      "category": "硬件与落地",
+      "summary": "PhysX (TGS) vs. MuJoCo 3.12.0 — open traces & offline verifier\"></meta> <link href=\" <meta itemprop=\"position\" content=\"3\"></meta> </span> </div> <div class=\"topic-category\"> <div class=\"discourse-tags list-tags\"><a href=\" class=\"discourse-tag\">isaac-sim-v6-2-0</a> </div> </div> </div> <div><meta itemprop=\"headline\" content=\"Cross-engine 500 Hz 5-finger grasp benchmark: Isaac Sim 6.2.0 GPU PhysX (TGS) vs. [...] everyone,</p> <blockquote> <p>Sharing a reproducible 500 Hz multi-finger grasp dataset built with <strong>NVIDIA Isaac Sim 6.2.0 (GPU PhysX, TGS solver)</strong> and independently audited against <strong>MuJoCo 3.12.0</strong>, in case it is useful for anyone studying contact solver sensitivity in dexterous manipulation.</p> <p><strong>Setup:</strong></p> <ul> <li><strong>Manipulator:</strong> HB-Arm [...] R1 (27-DOF arm + 5-finger articulated hand)</li> <li><strong>Object:</stron",
+      "relevance": "",
+      "url": "https://forums.developer.nvidia.com/t/cross-engine-500-hz-5-finger-grasp-benchmark-isaac-sim-6-2-0-gpu-physx-tgs-vs-mujoco-3-12-0-open-traces-offline-verifier/394451",
+      "sourceName": "forums.developer.nvidia.com",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手",
+        "数据与评测"
+      ],
+      "highlights": [
+        "MuJoCo 3.12.0 — open traces & offline verifier\"></meta> <link href=\" <meta itemprop=\"position\" content=\"3\"></meta> </span> </div> <div class=\"topic-category\"> <div class=\"discourse-tags list-tags\"><a href=\" class=\"discou",
+        "[...] everyone,</p> <blockquote> <p>Sharing a reproducible 500 Hz multi-finger grasp dataset built with <strong>NVIDIA Isaac Sim 6.2.0 (GPU PhysX, TGS solver)</strong> and independently audited against <strong>MuJoCo 3.1"
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
     },
     {
       "id": "paper-e7448a3851b4fea3a1a53d3a",
@@ -8730,7 +8912,7 @@
         "就在出货往上走、大额融资踩下刹车的年底,12 月 29 日,「合流 · 2026 极新具身智能创新论坛」在北京中关村(海淀)具身智能创新产业园 B 座二层多功能厅举行。论坛由极新主办,RoboVenture 与中关村(海淀)具身智能创新产业园联合主办。全天 300 人次到场,完成 9 场主题演讲、3 场圆桌对话与 6 家企业真机参展,《2026 全球具身智能产业发展与 2027 展望》报告、《2026 中国具身智能产业图谱》同日发布。",
         "[...] \n## 01上午场:走出展厅,先过财务与复制两道关\n上午场尾声,极新与 RoboVenture 创始人姜稳发布《2026 全球具身智能产业发展与 2027 展望》报告。报告提出一个冷峻判断。2026 年人形机器人已经裂出两本账,一本看销量出货,一本看真实工位上的有效劳动产出,后者才决定产业成熟度。面对 2027 年,报告将主线归结为四重合流。机器在真实作业中吸收失误持续学习的“自我淬炼”,通用物理大脑装进存量工业与工程设备的"
       ],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9011,7 +9193,7 @@
         "### 城市高度集中\n深圳有5家,包括众擎机器人、地瓜机器人、逐际动力等构成强大矩阵。",
         "上海有4家,它石智航、卜拉格科技、临界点AGILINK、灵初智能等均位于徐汇区,形成了以AI大模型+机器人硬件融合为特色的产业集群。"
       ],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9132,11 +9314,32 @@
       "kind": "paper"
     },
     {
+      "id": "article-053a0bcd4e0d2ec5e7b75c82",
+      "title": "101 AGIBOT Robots Join a Daily Parade at Chimelong Spaceship Park",
+      "date": "2026-12-30T06:28:53.000Z",
+      "category": "硬件与落地",
+      "summary": "News & Updates\n# 101 AGIBOT Robots Join a Daily Parade at Chimelong Spaceship Park\nAGIBOT humanoid robots dance in formation at Chimelong Spaceship Park.\nAt Chimelong Spaceship Park in Hengqin, Zhuhai, 101 AGIBOT robots take part in a daily parade. They move in six formations along a 216-meter route, wave to guests and finish with a synchronized dance alongside human performers. [...] AGIBOT’s LinkBots platform coordinates movement and timing across different robot models as the parade changes formations. In a separate park show, an AGIBOT X2 balances on a rolling ball.\nBeyond the parade, AGIBOT robots help visitors find their way, explain marine life and provide guest guidance at Chimelong Spaceship Hotel. Read the original AGIBOT announcement\nPlanning a robot experience for a theme park, hotel or other venue? Tell us what you’d like visitors to experience.",
+      "relevance": "",
+      "url": "https://store.agibot.com/blogs/newsroom/agibot-chimelong-robot-parade",
+      "sourceName": "store.agibot.com",
+      "authors": [],
+      "topics": [],
+      "highlights": [
+        "News & Updates\n# 101 AGIBOT Robots Join a Daily Parade at Chimelong Spaceship Park\nAGIBOT humanoid robots dance in formation at Chimelong Spaceship Park.",
+        "At Chimelong Spaceship Park in Hengqin, Zhuhai, 101 AGIBOT robots take part in a daily parade.",
+        "[...] AGIBOT’s LinkBots platform coordinates movement and timing across different robot models as the parade changes formations."
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
       "id": "article-acf04feb22f0b19f19da0b73",
       "title": "LingYu Real-World Robotics Dataset V1.1.0 — 47 Tasks & Long-Horizon Demonstrations",
-      "date": "2026-12-30T05:49:56.000Z",
+      "date": "2026-12-30T05:50:23.000Z",
       "category": "仿真与评测",
-      "summary": "# LingYu Real-World Robotics Dataset V1.1.0 — 47 Tasks & Long-Horizon Demonstrations\nOur second public release (`v1.1.0`), published December 30, introduces 53.05 hours of first-person bimanual teleoperation data, comprising 2,683 episodes across 47 distinct tasks and seven application scenarios. All demonstrations were recorded on the LingYu TA2 wheeled dual-arm robot. [...] \n## What's New in This Release\n- Native MCAP with original recording frequencies. Release 2 retains the original publication rates of individual streams, including stereo video at 45 Hz, VR controller inputs at 77 Hz, and arm joint commands at 200 Hz. Nanosecond-resolution MCAP timestamps allow researchers to select resampling rates and alignment strategies suited to their models. [...] \n- Richer multimodal. The recordings retain signals across more stages of the teleoperation pipeline, from the controller inputs to",
+      "summary": "# LingYu Real-World Robotics Dataset V1.1.0 — 47 Tasks & Long-Horizon Demonstrations\nOur second public release (`v1.1.0`), published December 30, introduces 53.05 hours of first-person bimanual teleoperation data, comprising 2,683 episodes across 47 distinct tasks and seven application scenarios. All demonstrations were recorded on the LingYu TA2 wheeled dual-arm robot. [...] \n## What's New in This Release\n* Native MCAP with original recording frequencies. Release 2 retains the original publication rates of individual streams, including stereo video at 45 Hz, VR controller inputs at 77 Hz, and arm joint commands at 200 Hz. Nanosecond-resolution MCAP timestamps allow researchers to select resampling rates and alignment strategies suited to their models. [...] \n* Richer multimodal. The recordings retain signals across more stages of the teleoperation pipeline, from the controller inputs to",
       "relevance": "",
       "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks",
       "sourceName": "huggingface.co",
@@ -9149,7 +9352,7 @@
         "All demonstrations were recorded on the LingYu TA2 wheeled dual-arm robot.",
         "The recordings retain signals across more stages of the teleoperation pipeline, from the controller inputs to target end-effector poses, joint commands, and actual robot motion."
       ],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9492,7 +9695,7 @@
         "开年至今,多家机器人公司密集发布融资消息,人形机器人公司估值水涨船高。与此同时,“机器人舞蹈”在春节庙会、商场开业等线下活动中也成了保留节目。仿佛一夜之间,机器人正加速走出实验室,走进工厂、商场和公共空间。",
         "融资数字的跳涨、订单数量的增加,究竟是技术成熟的标志,还是阶段性情绪推动的结果?当资本热钱涌入、企业密集布局、舆论持续升温,我们或许更需要冷静追问:机器人产业,真的已经站在蓬勃向上的拐点上了吗?"
       ],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9549,7 +9752,7 @@
         "\\[]\n1.4\n{ \"schema\\_version\": \"1.4\", \"artifacts\": \\[ \"/app/output\" ], \"task\": { \"name\": \"reactive-labs/w01-t04-conveyor-sort-sim2real-controller\" }, \"metadata\": { \"author\\_name\": \"Reactive Labs\", \"difficulty\": \"hard\", \"ca",
         "{ \"author\\_name\": \"Reactive Labs\", \"difficulty\": \"hard\", \"category\": \"robotics\", \"tags\": \\[ \"robotics\", \"mujoco\", \"sim2real\", \"closed-loop-control\", \"fault-detection\" ], \"world\": \"w01-conveyor-sorting-yamcell\" } [...] { "
       ],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9708,6 +9911,29 @@
       "kind": "paper"
     },
     {
+      "id": "article-7b4e1febde3bfc9aeeef0f36",
+      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences",
+      "date": "2026-12-29T14:21:14.000Z",
+      "category": "硬件与落地",
+      "summary": "“In a factory, the value of a robot is often measured by how efficiently it completes a task. In entertainment, the robot itself can be the reason people come to visit,” said Wang Chuang, Partner, Senior Vice President and President of the General-Purpose Humanoid Business at AGIBOT. “With NORA, we wanted to explore what happens when a robot can perform for an audience and then engage with individual members of that audience, remember them and build on those interactions over time.” [...] Its compact SlimJoint actuators integrate a titanium-alloy transmission directly into the joint housing, packing up to 103 degrees of freedom into a 49-kilogram frame. Meanwhile, AGIBOT’s MyoDrive linear actuators deliver up to 8,000 newtons of peak thrust—roughly 16 times NORA’s body weight—at speeds of up to 550 millimeters per second. [...] When equipped with its 21-degree-of-freedom direct-drive dex",
+      "relevance": "",
+      "url": "https://agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx?ref=blog.secondbrush.co.kr",
+      "sourceName": "agibot.com",
+      "authors": [],
+      "topics": [
+        "操作与灵巧手"
+      ],
+      "highlights": [
+        "“In a factory, the value of a robot is often measured by how efficiently it completes a task.",
+        "In entertainment, the robot itself can be the reason people come to visit,” said Wang Chuang, Partner, Senior Vice President and President of the General-Purpose Humanoid Business at AGIBOT.",
+        "“With NORA, we wanted to explore what happens when a robot can perform for an audience and then engage with individual members of that audience, remember them and build on those interactions over time.” [...] Its compact"
+      ],
+      "collectedAt": "2027-01-02T06:45:10.887Z",
+      "dateVerified": true,
+      "updatedAt": null,
+      "kind": "news"
+    },
+    {
       "id": "paper-a4f2cc1e03f0944ec908e61c",
       "title": "OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree",
       "date": "2026-12-29T14:05:29.000Z",
@@ -9814,7 +10040,7 @@
         "deepseek-ai/DeepSeek-V4.1-Flash [...] Simulation has become a standard tool for benchmarking robot policies at scale, yet existing large-scale benchmarks mainly target tabletop arms and wheeled mobile manipulators.",
         "We introduce BEHAVIOR Humanoid, a large-scale simulation benchmark for humanoid loco-manipulation and whole-body intelligence."
       ],
-      "collectedAt": "2027-01-01T07:14:00.880Z",
+      "collectedAt": "2027-01-02T06:45:10.887Z",
       "dateVerified": true,
       "updatedAt": null,
       "kind": "news"
@@ -9851,316 +10077,22 @@
       "dateVerified": true,
       "updatedAt": "2026-12-29T12:49:16.000Z",
       "kind": "paper"
-    },
-    {
-      "id": "paper-83af4354c611c921b887a9e8",
-      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-      "date": "2026-12-29T09:52:21.000Z",
-      "category": "论文",
-      "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR. On all four suites, it reaches 71.3% in 6k+, compared with 74.4% in 20k+. It also low",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46308",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Peiran Wu",
-        "Yunze Liu",
-        "Jing Wang",
-        "Haonan Ge",
-        "Yuchao Gu",
-        "Jin Cao",
-        "Yunong Liu",
-        "Zhuoyang Zhang",
-        "Wenkun He",
-        "Yecheng Wu",
-        "Dantong Niu",
-        "Zhen Dong",
-        "Yuke Zhu",
-        "Linxi Fan",
-        "Song Han",
-        "Han Cai"
-      ],
-      "topics": [
-        "强化学习"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T09:52:21.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-c2869bfd56e9b33fe0a308c8",
-      "title": "Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning",
-      "date": "2026-12-29T09:26:08.000Z",
-      "category": "论文",
-      "summary": "Robot learning pipelines increasingly rely on large-scale demonstration data aggregated from diverse sources, where task success is often the primary criterion for data validation and filtering. However, successful demonstrations can still encode physically costly execution patterns. We show that this creates a safety blind spot, where policies can complete tasks while systematically incurring hidden physical burden. To study this failure mode, we introduce Fatigue Injection, a diagnostic data-poisoning method that injects small, structured perturbations into successful demonstrations during data collection, targeting physical execution costs rather than task behavior. We quantify the resulting burden using cumulative fatigue damage and operating energy, two hardware-aware metrics that expose physical costs hidden behind successful executions. Across simulation and real-world manipulation tasks, policies trained on poisoned data achieve success rates comparable to clean baselines while",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46278",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Jian Kim",
-        "Sinjae Kang",
-        "JaeHyeok Doo",
-        "Kimin Lee"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "仿真与迁移"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T09:26:08.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-157500b83f5d2f4b903ea323",
-      "title": "RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training",
-      "date": "2026-12-29T09:09:51.000Z",
-      "category": "论文",
-      "summary": "Can a general-purpose AI agent, given a surgical robot as its body, take the role of the surgeon without being trained to suture? We gave a multimodal model with frozen weights the controls of a surgical console and command of both arms of a simulated surgical robot, and tested whether it can perform the central part of suturing by itself: a complete needle pass, from picking up the needle through both wound lips to extraction. The agent, RoSTA-0.1 (Robotic Surgical Task Agent), looks at stereo endoscope pictures, measures by pointing and writes its own trajectories as mathematics: the six-degree-of-freedom motion and jaw opening of both instruments as continuous functions of time. To pierce tissue, it turns the needle about the centre of the circle fitted to its own marks. The agent is not told where the needle or the tissue is and calls no trained skill. It receives written instructions with rules from development and a worked example in numbers; safety checks can refuse a motion. Th",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46256",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Yechan Seo",
-        "Dongho Yee",
-        "Seong Jeong",
-        "Hyuk Choi",
-        "Kyu Eun Lee",
-        "Hyoun-Joong Kong"
-      ],
-      "topics": [
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T09:09:51.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-eb4fba4bc095a4cdfdba3f06",
-      "title": "Code-Guided Policy Learning",
-      "date": "2026-12-29T09:08:30.000Z",
-      "category": "论文",
-      "summary": "Recent advances in coding agents have demonstrated remarkable capabilities in solving complex robotic manipulation tasks by generating and iteratively refining executable programs. However, current methods either rely on agents for direct robot control, incurring high latency and inference costs, or deploy executable programs, whose development requires considerable effort to ensure robustness in real-world environments. A promising solution is to distill the task-solving capabilities of coding agents into neural policies, but existing approaches primarily rely on offline demonstration generation, limiting the effectiveness of the capability transfer. In this work, we introduce Code-Guided Policy Learning (CGPL), a general agent-to-policy learning paradigm that leverages executable programs to guide neural policy learning. We instantiate CGPL by enabling coding agents to construct closed-loop programmatic teachers using privileged simulator states, which provide action supervision for ",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46251",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Yaoyutong Shen",
-        "Di Wu",
-        "Dongchen Zheng",
-        "Jiahui Chen",
-        "Feiran You",
-        "Jiayu Chen",
-        "Hongyang Du"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "仿真与迁移"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T09:08:30.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-35590b9b8d52019f1dac488b",
-      "title": "Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement",
-      "date": "2026-12-29T08:58:25.000Z",
-      "category": "论文",
-      "summary": "Reinforcement learning (RL) is cheap in simulation, but its result is judged on the real robot. The sim-to-real gap is difficult to close because a policy can learn to exploit small errors in the simulator. To narrow this gap, we study how the simulator and the policy co-evolve. Recursive Sim-to-Real (RS2R) alternates between two parameter spaces. In the policy space, it trains a residual policy on a reference trajectory by safe RL in the current simulator. In the simulation space, it keeps the played trajectories fixed and re-fits the simulator's physical parameters to what the robot did. New rounds start from the best behavior that the robot has shown. We test RS2R on a bimanual robot with two 20-DoF hands (54 joints) that learns piano pieces from human video; the piano resets itself, and the keyboard's MIDI output provides a verifiable score for every run. LLM coding agents (Claude Opus 5.5 and OpenAI GPT-6.3-Astra) operate the loop. On its first attempt at Mozart's Turkish March, o",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46234",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Hanjiang Hu",
-        "Silong Yong",
-        "Cheng Yang",
-        "Menglei Chai",
-        "Spencer Ma",
-        "Bowei Li",
-        "Chen Cao",
-        "Leo Chenghui Li"
-      ],
-      "topics": [
-        "强化学习",
-        "仿真与迁移"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T08:58:25.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-1682d4fb1c0b7b7b029ff4b5",
-      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-      "date": "2026-12-29T08:51:45.000Z",
-      "category": "论文",
-      "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46224",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Dahui Gao",
-        "Kewei Shi",
-        "Meishan Guo",
-        "Lu Liu",
-        "Ruonan Wu",
-        "Xiangrui Hou",
-        "Jiayi Zhou",
-        "Chaozhuo Li",
-        "Chenhao Yu",
-        "Yaodong Yang",
-        "Wei Cui",
-        "Bowen Qin",
-        "Xi Wang",
-        "Jiakang Liu",
-        "Wenxuan Song",
-        "Boyuan Chen",
-        "Yuhao Zhang",
-        "Huanran Wang",
-        "Huan Yang",
-        "Shaqi Luo"
-      ],
-      "topics": [
-        "VLA 与动作模型",
-        "操作与灵巧手",
-        "模仿学习",
-        "仿真与迁移",
-        "世界模型",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T08:51:45.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-15f18f044a06429e24dd1cf4",
-      "title": "Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit",
-      "date": "2026-12-29T08:31:45.000Z",
-      "category": "论文",
-      "summary": "A humanoid can complete a jump without falling yet land before its reference. Early landing can decide whether a robot clears a gap or reaches a target. We score takeoff, touchdown, airtime, and landing support for flights in the BONES-SEED G1 library. Many references are inconsistent with gravity: their center-of-mass trajectories accelerate downward at a median 0.83 g, so they ask for more airtime than their own takeoff speed allows. On 7,784 such flights, five tracking deployments complete 14% to 35% against reference timing and 33% to 54% against ballistic timing, and the two leading deployments swap order. Much of the launch-speed shortfall lies in the references. When we retime 336 references to their ballistic duration, the executed flights stay close to the originals: against the same ballistic target, completion changes by at most 3 percentage points wherever both runs can be judged. The gain comes mainly from correcting the target, not from new behavior. On a physical G1, med",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46197",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Zihao Lian",
-        "Junjie Qiao",
-        "Chenxu Zhao",
-        "Xueguan Song",
-        "Ziyun Kan"
-      ],
-      "topics": [
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T08:31:45.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-7cacbe7e4d82d4aa579707b3",
-      "title": "RoBOReL: Bayes Optimal Offline Meta Reinforcement Learning for Robotic Manipulation",
-      "date": "2026-12-29T08:23:59.000Z",
-      "category": "论文",
-      "summary": "Reinforcement learning (RL) on real robots can potentially adapt behavior to changing environment conditions, but is challenging due to the slow process of learning from interactions. While recent progress has been made in learning single tasks, using offline data, demonstrations, or prior knowledge, adapting to multiple possible tasks effectively multiplies the required resources for learning and model selection. To address this, we propose an offline framework for real robot Meta RL. By focusing on a (approximately) Bayes-optimal approach, our method learns the fastest adaptation possible, solving new tasks in a handful of attempts. By designing novel data collection and offline policy evaluation techniques, our method allows to collect data once, and select a well-performing policy checkpoint without any additional robot time. We demonstrate promising results in simulation and on a challenging real robot peg insertion task. Video rollouts are provided on our project page: https://si",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46184",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Adi Levy",
-        "Tal Daniel",
-        "Orr Krupnik",
-        "Tom Jurgenson",
-        "Elisei Shafer",
-        "Aviv Tamar"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "强化学习",
-        "仿真与迁移",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T08:23:59.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-80005a5a229d6150f80fca06",
-      "title": "Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients",
-      "date": "2026-12-29T08:18:56.000Z",
-      "category": "论文",
-      "summary": "Contact-rich manipulation with highly compliant tools, such as wiping a surface with a sponge, challenges classical variable impedance control: the tool has nonlinear, hysteretic dynamics that are hard to model precisely. Reinforcement learning requires far more physical trials to tune gains. We adapt impedance online from a budget of 400 physical trials. A compact frozen surrogate reward model maps measured tactile states and candidate stiffness/damping gains to a bounded interaction-quality score. At each stroke boundary, a trust-region step along the model's analytic gradient updates gains for the next stroke, yielding smooth, bounded gain trajectories. A warm start combining a brief physical probe and model search handles expected context shifts, while online updates respond to abrupt changes. On an unseen low-friction surface, the controller recovers near-optimal compliance within roughly six strokes. On a high-friction surface far outside the training range, under identical rewar",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46176",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Ziqi Wang",
-        "Bruce Qing Tang",
-        "Lingbo Feng",
-        "Chang Liu",
-        "Zhibo Pang"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "强化学习",
-        "仿真与迁移"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T08:18:56.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "paper-0c4abeb88abecb0e0673de81",
-      "title": "On Relational Contact Grounding for Visual Robotic Manipulation from Play",
-      "date": "2026-12-29T07:59:17.000Z",
-      "category": "论文",
-      "summary": "Generative models for robotic manipulation trained on unstructured play still struggle to execute precise physical interactions involving multiple objects. Prior work improves trajectory generation by scaling neural architectures, tuning chunk execution, or extracting robot waypoints, yet rarely isolates which modeling choice drives multi-stage success. In this paper, our main goal is to investigate the extent to which different factors affect manipulation performance. For this purpose, we develop a controlled experimental framework that extracts 3D contact locations from passive play using forward kinematics, learns to predict these locations from monocular images, and can explicitly constrain generated trajectories to the predicted contacts. Our experiments reveal that the advantage of expressive generative models over substantially simpler trajectory predictors diminishes when both start and end contact locations are explicitly constrained. On OGBench Cube rearrangement, combining c",
-      "relevance": "",
-      "url": "https://arxiv.org/abs/2612.46151",
-      "sourceName": "arXiv · 预印本",
-      "authors": [
-        "Adam T. Müller",
-        "Nicolaj C. Stache",
-        "Robby T. Tan"
-      ],
-      "topics": [
-        "操作与灵巧手",
-        "数据与评测"
-      ],
-      "highlights": [],
-      "collectedAt": "2026-12-30T06:48:57.454Z",
-      "dateVerified": true,
-      "updatedAt": "2026-12-29T07:59:17.000Z",
-      "kind": "paper"
     }
   ],
   "updateInfo": {
     "jobsAttemptAt": "2027-01-01T07:14:00.880Z",
-    "newsAttemptAt": "2027-01-01T07:14:00.880Z",
+    "newsAttemptAt": "2027-01-02T06:45:10.887Z",
     "schedule": "资讯每日更新，岗位每三天更新；手动刷新读取最新已发布内容。",
-    "searchRequests": 18
+    "searchRequests": 6
   },
   "scheduler": {
     "enabled": true,
     "intervalHours": 72,
     "nextRunAt": "2027-01-04T07:14:00.880Z",
-    "lastRunAt": "2027-01-01T07:14:00.880Z",
-    "lastFinishedAt": "2027-01-01T07:14:00.880Z",
-    "budgetDay": "2027-01-01",
-    "budgetUsed": 18,
+    "lastRunAt": "2027-01-02T06:45:10.887Z",
+    "lastFinishedAt": "2027-01-02T06:45:10.887Z",
+    "budgetDay": "2027-01-02",
+    "budgetUsed": 6,
     "budgetLimit": 18,
     "hostRequired": false,
     "running": false
